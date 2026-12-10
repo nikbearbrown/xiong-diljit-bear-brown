@@ -4,11 +4,17 @@
   "posting_pages": {
     "demo-av-101": "jobs/demo-av-101.md",
     "demo-av-102": "jobs/demo-av-102.md",
-    "demo-jl-202": "jobs/demo-jl-202.md"
+    "demo-jl-202": "jobs/demo-jl-202.md",
+    "demo-jl-203": "jobs/demo-jl-203.md",
+    "demo-av-103": "jobs/demo-av-103.md",
+    "demo-av-104": "jobs/demo-av-104.md"
   },
   "new": [],
   "open": [
-    "demo-av-102"
+    "demo-av-102",
+    "demo-av-103",
+    "demo-av-104",
+    "demo-jl-203"
   ],
   "explicit_closed": [
     "demo-av-101"

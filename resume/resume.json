@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "fictional": true,
+  "display_name": "Xiong Diljit Bear Brown",
+  "headline": "Early-career applied AI engineer",
+  "research_question": "How can people inspect AI decisions, and how does AI change outcomes and workloads?",
+  "education": [
+    {
+      "degree": "M.S. Computer Science (Applied AI)",
+      "institution": "Meridian Harbor University",
+      "status": "expected",
+      "year": 2027
+    },
+    {
+      "degree": "B.S. Computing",
+      "institution": "Alder Coast College",
+      "status": "completed",
+      "year": 2024
+    }
+  ],
+  "experience": [
+    {
+      "title": "Applied AI Engineering Co-op",
+      "organization": "Mossglass Civic Analytics",
+      "year": 2026,
+      "evidence_ids": [
+        "tracelens",
+        "who-benefits"
+      ]
+    },
+    {
+      "title": "Software & Data Engineering Intern",
+      "organization": "Kitewater Instrumentation",
+      "year": 2025,
+      "evidence_ids": [
+        "signal-ledger"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tracelens",
+      "kind": "fictional_portfolio",
+      "title": "TraceLens",
+      "path": "portfolio/tracelens.md",
+      "skills": [
+        "python-evaluation",
+        "model-error-analysis",
+        "human-ai-interface",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "who-benefits",
+      "kind": "fictional_portfolio",
+      "title": "Who Benefits?",
+      "path": "portfolio/who-benefits.md",
+      "skills": [
+        "statistical-analysis",
+        "subgroup-error-analysis",
+        "data-visualization",
+        "uncertainty-communication"
+      ]
+    },
+    {
+      "id": "signal-ledger",
+      "kind": "fictional_portfolio",
+      "title": "Signal Ledger",
+      "path": "portfolio/signal-ledger.md",
+      "skills": [
+        "data-validation",
+        "reproducible-testing",
+        "observability",
+        "data-visualization"
+      ]
+    }
+  ],
+  "role_targets": [
+    {
+      "title": "AI Evals Engineer",
+      "role_id": "ai-evaluations-engineer",
+      "priority": "primary"
+    },
+    {
+      "title": "AI Engineer, Model Quality and Performance",
+      "role_id": "ai-evaluations-engineer",
+      "priority": "primary"
+    },
+    {
+      "title": "Software Engineer, AI Native UX",
+      "role_id": "human-ai-interface-engineer",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Frontend Engineer, AI Observability & Evals Platform",
+      "role_id": "human-ai-interface-engineer",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Evaluation Data Analyst, Agentic Search",
+      "role_id": "ai-evaluation-data-analyst",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Responsible AI Specialist",
+      "role_id": "responsible-ai-specialist",
+      "priority": "explore"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+case_id,fictional_group,error,human_review
+fictional-01,A,0,0
+fictional-02,A,0,0
+fictional-03,A,0,1
+fictional-04,A,1,1
+fictional-05,B,0,0
+fictional-06,B,0,1
+fictional-07,B,1,1
+fictional-08,B,1,1

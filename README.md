@@ -4,10 +4,11 @@
 
 Xiong Diljit Bear Brown is a made-up job seeker. This is a public example of an **AI Jobs tracker**, not a real résumé, a live board, or anyone’s application history.
 
-Xiong wants to move from software engineering into research software and model evaluation. The tracker separates the kinds of work Xiong wants, the organizations that offer it, individual job postings, and what happened after applying.
+Xiong wants to become an applied AI engineer who can explain how AI works, design interfaces for inspecting it, and measure how it changes people’s work. Model evaluation is the first-choice path. The tracker separates the kinds of work Xiong wants, the organizations that offer it, individual job postings, and what happened after applying.
 
 | Start here | What you can inspect |
 | --- | --- |
+| [Fictional résumé](resume/README.md) · [Portfolio](portfolio/README.md) | Background, project evidence, and what Xiong still needs to demonstrate |
 | [Organizations](organizations/README.md) | Who does the work, and where they recruit |
 | [Occupations](occupations/README.md) · [Roles](roles/README.md) | A broad career versus a specific kind of work |
 | [Job postings](jobs/README.md) | Individual requisitions, evidence and next steps |
