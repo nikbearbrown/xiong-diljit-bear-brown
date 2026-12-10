@@ -29,8 +29,45 @@ class InternshipSamples(unittest.TestCase):
         import json
         from scripts.internship_samples import ROOT
         resume=json.loads((ROOT/'resume/resume.json').read_text())
-        intent=json.loads((ROOT/'search/profile.yml').read_text())
+        intent=json.loads((ROOT/'profile/profile.yml').read_text())
         self.assertFalse({'role_targets','research_question','target_roles'} & resume.keys())
         self.assertTrue(intent['target_roles'])
         self.assertTrue(resume['experience'][0]['record_is_fictional'])
         self.assertEqual(resume['experience'][0]['organization'],'Humanitarians AI')
+
+    def test_control_review_cannot_be_self_approved(self):
+        from scripts.internship_samples import control_readiness
+        f=read('mycroft-controls.json')
+        f['controls'][0]['reviewer']=f['controls'][0]['preparer']
+        self.assertEqual(control_readiness(f)[0]['issues'],['reviewer_not_independent'])
+
+    def test_duplicate_candidates_require_matching_vendor(self):
+        from scripts.internship_samples import aging_workbench
+        f=read('mycroft-aging.json')
+        f['invoices'][1]['vendor_id']='other-vendor'
+        got=aging_workbench(f)
+        self.assertEqual(got['duplicate_candidates'],[])
+        self.assertEqual(sum(got['bucket_cents'].values()),60000)
+
+    def test_campaign_rejects_impossible_counts_and_preserves_missing_denominator(self):
+        from scripts.internship_samples import campaign_results
+        f=read('madison-results.json')
+        self.assertIsNone(campaign_results(f)['arms'][2]['rate'])
+        f[0]['conversions']=101
+        with self.assertRaises(ValueError):
+            campaign_results(f)
+
+    def test_profile_and_fictional_work_status_boundary(self):
+        import json
+        from scripts.internship_samples import ROOT
+        cv=json.loads((ROOT/'resume/resume.json').read_text())
+        profile=json.loads((ROOT/'profile/profile.yml').read_text())
+        status=cv['us_work_eligibility']
+        self.assertEqual(status['student_visa_class'],'F-1')
+        self.assertTrue(status['record_is_fictional'])
+        self.assertFalse(status['unrestricted_us_work_authorization'])
+        self.assertIsNone(status['current_authorization_basis'])
+        self.assertFalse({'doctoral_paths','research_interests','geography'} & cv.keys())
+        self.assertNotIn('us_work_eligibility',profile)
+        self.assertEqual(len(cv['experience'][0]['evidence_ids']),5)
+        self.assertTrue(all((ROOT/'roles'/f"{t['role_id']}.md").exists() for t in profile['target_roles']))

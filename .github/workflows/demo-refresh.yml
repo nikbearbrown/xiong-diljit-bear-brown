@@ -11,6 +11,8 @@ on:
       - 'tests/**'
       - 'jobs/official-watchlist.json'
       - 'resume/resume.json'
+      - 'profile/**'
+      - 'portfolio/work-samples/**'
       - '.github/workflows/demo-refresh.yml'
 
 permissions:

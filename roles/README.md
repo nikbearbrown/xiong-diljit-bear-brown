@@ -11,3 +11,8 @@
 - [Responsible AI Specialist](responsible-ai-specialist.md)
 - [Data Pipeline Engineer](data-pipeline-engineer.md)
 - [Interpretability Research Engineer](interpretability-research-engineer.md)
+
+## Exploratory paths from the Humanitarians AI work samples
+
+- [Financial Analyst (finance analytics / FP&A)](financial-analyst.md)
+- [Marketing Analyst (AI-assisted branding and campaign analytics)](marketing-analytics-specialist.md)

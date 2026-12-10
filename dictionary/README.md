@@ -100,3 +100,6 @@
 - [Mycroft reconciliation queue](../portfolio/mycroft-reconciliation.md)
 - [Madison claim review ledger](../portfolio/madison-claim-review.md)
 - [Humanitarians AI](../organizations/humanitarians-ai.md) · real organization, fictional internship.
+- [Mycroft control evidence checker](../portfolio/mycroft-control-evidence.md)
+- [Mycroft AP aging workbench](../portfolio/mycroft-aging-workbench.md)
+- [Madison campaign results audit](../portfolio/madison-campaign-results.md)

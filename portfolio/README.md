@@ -13,4 +13,8 @@ These are example evidence pages for a fictional résumé. Only the small linked
 - [Mycroft reconciliation queue](mycroft-reconciliation.md): trace seeded ledger exceptions and stop on invalid inputs.
 - [Madison claim review ledger](madison-claim-review.md): separate claim scope, checked evidence, and owner approval.
 
-These two small prototypes have runnable checks. They do not represent deployed upstream features.
+- [Mycroft control-evidence readiness checker](mycroft-control-evidence.md)
+- [Mycroft accounts-payable aging workbench](mycroft-aging-workbench.md)
+- [Madison campaign results audit](madison-campaign-results.md)
+
+These five small prototypes have runnable checks. They do not represent deployed upstream features.

@@ -1,0 +1,29 @@
+{
+  "period": "2026-Q3",
+  "reviewers": [
+    "reviewer-b"
+  ],
+  "controls": [
+    {
+      "id": "C01",
+      "evidence_period": "2026-Q3",
+      "preparer": "preparer-a",
+      "reviewer": "reviewer-b",
+      "source": "fixture-control-log#C01"
+    },
+    {
+      "id": "C02",
+      "evidence_period": "2026-Q2",
+      "preparer": "preparer-a",
+      "reviewer": "reviewer-b",
+      "source": "fixture-control-log#C02"
+    },
+    {
+      "id": "C03",
+      "evidence_period": "2026-Q3",
+      "preparer": "preparer-a",
+      "reviewer": null,
+      "source": "fixture-control-log#C03"
+    }
+  ]
+}

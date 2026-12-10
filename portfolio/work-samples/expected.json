@@ -56,5 +56,75 @@
       "locator": "sample-observation-log/row-01",
       "owner_signoff": false
     }
-  ]
+  ],
+  "mycroft_controls": [
+    {
+      "id": "C01",
+      "source": "fixture-control-log#C01",
+      "status": "ready_for_review",
+      "issues": [],
+      "effectiveness_signoff": false
+    },
+    {
+      "id": "C02",
+      "source": "fixture-control-log#C02",
+      "status": "blocked",
+      "issues": [
+        "wrong_period"
+      ],
+      "effectiveness_signoff": false
+    },
+    {
+      "id": "C03",
+      "source": "fixture-control-log#C03",
+      "status": "blocked",
+      "issues": [
+        "missing_reviewer"
+      ],
+      "effectiveness_signoff": false
+    }
+  ],
+  "mycroft_aging": {
+    "as_of": "2026-10-31",
+    "bucket_cents": {
+      "current": 15000,
+      "1-30": 20000,
+      "31-60": 0,
+      "61-90": 0,
+      "91+": 25000
+    },
+    "duplicate_candidates": [
+      [
+        "AP-1",
+        "AP-2"
+      ]
+    ],
+    "confirmed_duplicates": []
+  },
+  "madison_results": {
+    "arms": [
+      {
+        "arm": "A",
+        "source": "fixture-campaign-log#A",
+        "conversions": 12,
+        "eligible_visits": 100,
+        "rate": 0.12
+      },
+      {
+        "arm": "B",
+        "source": "fixture-campaign-log#B",
+        "conversions": 18,
+        "eligible_visits": 120,
+        "rate": 0.15
+      },
+      {
+        "arm": "unknown-denominator",
+        "source": "fixture-campaign-log#C",
+        "conversions": 7,
+        "eligible_visits": null,
+        "rate": null
+      }
+    ],
+    "causal_effect_estimated": false
+  }
 }

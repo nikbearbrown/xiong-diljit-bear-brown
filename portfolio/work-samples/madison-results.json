@@ -1,0 +1,20 @@
+[
+  {
+    "arm": "A",
+    "eligible_visits": 100,
+    "conversions": 12,
+    "source": "fixture-campaign-log#A"
+  },
+  {
+    "arm": "B",
+    "eligible_visits": 120,
+    "conversions": 18,
+    "source": "fixture-campaign-log#B"
+  },
+  {
+    "arm": "unknown-denominator",
+    "eligible_visits": null,
+    "conversions": 7,
+    "source": "fixture-campaign-log#C"
+  }
+]

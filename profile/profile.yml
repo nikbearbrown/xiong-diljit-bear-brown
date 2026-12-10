@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "fictional": true,
+  "description": "How can people inspect AI decisions, and how does AI change outcomes and workloads?",
+  "target_roles": [
+    {
+      "title": "AI Evals Engineer",
+      "role_id": "ai-evaluations-engineer",
+      "priority": "primary"
+    },
+    {
+      "title": "AI Engineer, Model Quality and Performance",
+      "role_id": "model-quality-and-performance-engineer",
+      "priority": "primary"
+    },
+    {
+      "title": "Software Engineer, AI Native UX",
+      "role_id": "human-ai-interface-engineer",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Frontend Engineer, AI Observability & Evals Platform",
+      "role_id": "ai-observability-frontend-engineer",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Evaluation Data Analyst, Agentic Search",
+      "role_id": "ai-evaluation-data-analyst",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Responsible AI Specialist",
+      "role_id": "responsible-ai-specialist",
+      "priority": "explore"
+    },
+    {
+      "title": "Financial Analyst (finance analytics / FP&A)",
+      "role_id": "financial-analyst",
+      "priority": "explore",
+      "source_url": "https://www.onetonline.org/link/summary/13-2051.00"
+    },
+    {
+      "title": "Marketing Analyst (AI-assisted branding and campaign analytics)",
+      "role_id": "marketing-analytics-specialist",
+      "priority": "explore",
+      "source_url": "https://www.onetonline.org/link/summary/13-1161.00"
+    }
+  ],
+  "geography": {
+    "primary_country": "US",
+    "locations": [
+      "Boston, MA"
+    ],
+    "other_us_locations": "consider",
+    "open_to_remote": true
+  },
+  "notes": "Career goals only; no qualifications, visa or sponsorship claims.",
+  "research_interests": [
+    "Interpretable AI and usable oversight interfaces",
+    "AI evaluation and statistical visualization",
+    "Responsible AI and effects on people and work",
+    "Explainable AI for finance operations and audit decisions",
+    "AI-assisted branding, consumer behavior and marketing measurement"
+  ],
+  "doctoral_paths": [
+    {
+      "fields": [
+        "Computer science",
+        "Machine learning",
+        "Statistics",
+        "Human-computer interaction"
+      ],
+      "priority": "explore",
+      "question": "When does a better AI explanation help a reviewer detect model errors?",
+      "program_page": "../phd/northeastern-computer-science.md"
+    },
+    {
+      "fields": [
+        "Finance",
+        "Information Systems"
+      ],
+      "priority": "explore",
+      "question": "When do source-linked AI explanations help analysts diagnose financial exceptions without overlooking control failures?",
+      "program_url": "https://www.bu.edu/questrom/phd-program/academics/"
+    },
+    {
+      "fields": [
+        "Marketing",
+        "Information Systems"
+      ],
+      "priority": "explore",
+      "question": "How does AI assistance affect the accuracy of brand claims, consumer trust, and campaign measurement?",
+      "program_url": "https://www.bu.edu/questrom/phd-program/academics/"
+    }
+  ]
+}

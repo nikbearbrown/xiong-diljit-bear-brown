@@ -34,7 +34,10 @@
       "record_is_fictional": true,
       "evidence_ids": [
         "mycroft-reconciliation",
-        "madison-claim-review"
+        "madison-claim-review",
+        "mycroft-control-evidence",
+        "mycroft-aging-workbench",
+        "madison-campaign-results"
       ]
     }
   ],
@@ -97,6 +100,51 @@
         "evidence-provenance",
         "reproducible-testing"
       ]
+    },
+    {
+      "id": "mycroft-control-evidence",
+      "kind": "fictional_portfolio",
+      "title": "Mycroft control-evidence readiness checker",
+      "path": "portfolio/mycroft-control-evidence.md",
+      "skills": [
+        "data-validation",
+        "reproducible-testing",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "mycroft-aging-workbench",
+      "kind": "fictional_portfolio",
+      "title": "Mycroft accounts-payable aging workbench",
+      "path": "portfolio/mycroft-aging-workbench.md",
+      "skills": [
+        "data-validation",
+        "statistical-analysis",
+        "reproducible-testing"
+      ]
+    },
+    {
+      "id": "madison-campaign-results",
+      "kind": "fictional_portfolio",
+      "title": "Madison campaign results audit",
+      "path": "portfolio/madison-campaign-results.md",
+      "skills": [
+        "statistical-analysis",
+        "data-visualization",
+        "uncertainty-communication"
+      ]
     }
-  ]
+  ],
+  "us_work_eligibility": {
+    "as_of": "2026-12-10",
+    "student_visa_class": "F-1",
+    "immigration_status": "F-1 academic student",
+    "unrestricted_us_work_authorization": false,
+    "current_off_campus_work_authorization": "not_documented",
+    "current_authorization_basis": null,
+    "current_authorization_end_date": null,
+    "future_employer_sponsorship_need": "not_determined",
+    "record_is_fictional": true,
+    "general_rules_source": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment"
+  }
 }
