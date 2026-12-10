@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "applications": [
+    {
+      "application_id": "demo-app-1",
+      "posting": {
+        "posting_id": "demo-av-101",
+        "organization": "Aster Vale Research Lab",
+        "title": "Research Software Engineer",
+        "page": "jobs/demo-av-101.md"
+      },
+      "events": [
+        {
+          "event_id": "demo-app-1-1",
+          "date": "2026-12-01",
+          "type": "applied"
+        },
+        {
+          "event_id": "demo-app-1-2",
+          "date": "2026-12-05",
+          "type": "no_response_as_of"
+        },
+        {
+          "event_id": "demo-app-1-3",
+          "date": "2026-12-07",
+          "type": "interview_scheduled"
+        },
+        {
+          "event_id": "demo-app-1-4",
+          "date": "2026-12-09",
+          "type": "interview_completed"
+        }
+      ]
+    },
+    {
+      "application_id": "demo-app-2",
+      "posting": {
+        "posting_id": "demo-jl-202",
+        "organization": "Juniper Lantern Systems",
+        "title": "AI Evaluations Engineer",
+        "page": "jobs/demo-jl-202.md"
+      },
+      "events": [
+        {
+          "event_id": "demo-app-2-1",
+          "date": "2026-12-03",
+          "type": "applied"
+        },
+        {
+          "event_id": "demo-app-2-2",
+          "date": "2026-12-08",
+          "type": "rejected"
+        }
+      ]
+    }
+  ]
+}

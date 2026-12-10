@@ -1,0 +1,33 @@
+{
+  "fictional": true,
+  "scenario_day": 2,
+  "posting_pages": {
+    "demo-av-101": "jobs/demo-av-101.md",
+    "demo-av-102": "jobs/demo-av-102.md",
+    "demo-jl-202": "jobs/demo-jl-202.md"
+  },
+  "new": [],
+  "open": [
+    "demo-av-102"
+  ],
+  "explicit_closed": [
+    "demo-av-101"
+  ],
+  "unverified": [
+    "demo-jl-202"
+  ],
+  "applications": {
+    "demo-app-1": {
+      "posting_id": "demo-av-101",
+      "stage": "interview_completed",
+      "date_applied": "2026-12-01",
+      "last_event": "interview_completed"
+    },
+    "demo-app-2": {
+      "posting_id": "demo-jl-202",
+      "stage": "rejected",
+      "date_applied": "2026-12-03",
+      "last_event": "rejected"
+    }
+  }
+}

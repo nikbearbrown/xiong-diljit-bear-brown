@@ -1,0 +1,40 @@
+{
+  "fictional": true,
+  "anchor_utc": "2026-12-10",
+  "days": [
+    {
+      "open": [
+        "demo-av-101",
+        "demo-jl-202"
+      ],
+      "explicit_closed": [],
+      "unverified": []
+    },
+    {
+      "open": [
+        "demo-av-101",
+        "demo-av-102"
+      ],
+      "explicit_closed": [],
+      "unverified": [
+        "demo-jl-202"
+      ]
+    },
+    {
+      "open": [
+        "demo-av-102"
+      ],
+      "explicit_closed": [
+        "demo-av-101"
+      ],
+      "unverified": [
+        "demo-jl-202"
+      ]
+    }
+  ],
+  "posting_pages": {
+    "demo-av-101": "jobs/demo-av-101.md",
+    "demo-av-102": "jobs/demo-av-102.md",
+    "demo-jl-202": "jobs/demo-jl-202.md"
+  }
+}

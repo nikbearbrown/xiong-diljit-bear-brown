@@ -1,0 +1,20 @@
+{
+  "fictional": true,
+  "display_name": "Xiong Diljit Bear Brown",
+  "evidence": [
+    {
+      "id": "fictional-validation-fixture",
+      "skills": [
+        "python",
+        "data-validation",
+        "reproducibility"
+      ],
+      "description": "Invented Python validation project containing repeatable local fixtures."
+    }
+  ],
+  "target_role": "ai-evaluations-engineer",
+  "missing": [
+    "independently-reviewed-evaluation",
+    "baseline-comparison"
+  ]
+}

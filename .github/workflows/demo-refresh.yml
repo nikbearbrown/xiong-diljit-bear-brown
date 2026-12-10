@@ -1,0 +1,38 @@
+name: Daily fictional refresh
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'fixtures/**'
+      - 'applications/history.example.json'
+      - '.github/workflows/demo-refresh.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check the demo
+        run: python3 -m unittest discover -s tests -v
+      - name: Generate the synthetic digest
+        run: |
+          python3 scripts/refresh.py --output out
+          cat out/daily-digest.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the synthetic report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fictional-tracker-report
+          path: out/
+          retention-days: 7
