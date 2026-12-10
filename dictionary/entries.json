@@ -496,182 +496,6 @@
       ]
     },
     {
-      "id": "demo-av-101",
-      "kind": "posting",
-      "label": "DEMO-AV-101 · Research Software Engineer",
-      "path": "jobs/demo-av-101.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "instance_of_role",
-          "target": "research-software-engineer"
-        },
-        {
-          "type": "posted_by",
-          "target": "aster-vale-research-lab"
-        }
-      ]
-    },
-    {
-      "id": "demo-jl-202",
-      "kind": "posting",
-      "label": "DEMO-JL-202 · AI Evaluations Engineer",
-      "path": "jobs/demo-jl-202.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "instance_of_role",
-          "target": "ai-evaluations-engineer"
-        },
-        {
-          "type": "posted_by",
-          "target": "juniper-lantern-systems"
-        }
-      ]
-    },
-    {
-      "id": "demo-jl-203",
-      "kind": "posting",
-      "label": "DEMO-JL-203 · Software Engineer, AI Native UX",
-      "path": "jobs/demo-jl-203.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "instance_of_role",
-          "target": "human-ai-interface-engineer"
-        },
-        {
-          "type": "posted_by",
-          "target": "juniper-lantern-systems"
-        }
-      ]
-    },
-    {
-      "id": "demo-av-103",
-      "kind": "posting",
-      "label": "DEMO-AV-103 · Evaluation Data Analyst, Agentic Search",
-      "path": "jobs/demo-av-103.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "instance_of_role",
-          "target": "ai-evaluation-data-analyst"
-        },
-        {
-          "type": "posted_by",
-          "target": "aster-vale-research-lab"
-        }
-      ]
-    },
-    {
-      "id": "demo-av-104",
-      "kind": "posting",
-      "label": "DEMO-AV-104 · Responsible AI Specialist",
-      "path": "jobs/demo-av-104.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "instance_of_role",
-          "target": "responsible-ai-specialist"
-        },
-        {
-          "type": "posted_by",
-          "target": "aster-vale-research-lab"
-        }
-      ]
-    },
-    {
-      "id": "demo-av-102",
-      "kind": "posting",
-      "label": "DEMO-AV-102 · Data Pipeline Engineer",
-      "path": "jobs/demo-av-102.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "instance_of_role",
-          "target": "data-pipeline-engineer"
-        },
-        {
-          "type": "posted_by",
-          "target": "aster-vale-research-lab"
-        }
-      ]
-    },
-    {
-      "id": "alder-coast-college",
-      "kind": "organization",
-      "label": "Alder Coast College",
-      "path": "organizations/alder-coast-college.md",
-      "fictional": true,
-      "relations": []
-    },
-    {
-      "id": "aster-vale-research-lab",
-      "kind": "organization",
-      "label": "Aster Vale Research Lab",
-      "path": "organizations/aster-vale-research-lab.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "example_posting",
-          "target": "demo-av-101"
-        },
-        {
-          "type": "example_posting",
-          "target": "demo-av-103"
-        },
-        {
-          "type": "example_posting",
-          "target": "demo-av-104"
-        },
-        {
-          "type": "example_posting",
-          "target": "demo-av-102"
-        }
-      ]
-    },
-    {
-      "id": "juniper-lantern-systems",
-      "kind": "organization",
-      "label": "Juniper Lantern Systems",
-      "path": "organizations/juniper-lantern-systems.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "example_posting",
-          "target": "demo-jl-202"
-        },
-        {
-          "type": "example_posting",
-          "target": "demo-jl-203"
-        }
-      ]
-    },
-    {
-      "id": "kitewater-instrumentation",
-      "kind": "organization",
-      "label": "Kitewater Instrumentation",
-      "path": "organizations/kitewater-instrumentation.md",
-      "fictional": true,
-      "relations": []
-    },
-    {
-      "id": "meridian-harbor-university",
-      "kind": "organization",
-      "label": "Meridian Harbor University",
-      "path": "organizations/meridian-harbor-university.md",
-      "fictional": true,
-      "relations": []
-    },
-    {
-      "id": "mossglass-civic-analytics",
-      "kind": "organization",
-      "label": "Mossglass Civic Analytics",
-      "path": "organizations/mossglass-civic-analytics.md",
-      "fictional": true,
-      "relations": []
-    },
-    {
       "id": "reproducible-data-systems",
       "kind": "course",
       "label": "INFO 7390 · Advances in Data Sciences and Architecture",
@@ -702,19 +526,6 @@
         {
           "type": "practices",
           "target": "statistical-analysis"
-        }
-      ]
-    },
-    {
-      "id": "meridian-harbor-computing",
-      "kind": "program",
-      "label": "Meridian Harbor University · Computing PhD",
-      "path": "phd/meridian-harbor-computing.md",
-      "fictional": true,
-      "relations": [
-        {
-          "type": "offered_by",
-          "target": "meridian-harbor-university"
         }
       ]
     },
@@ -790,6 +601,185 @@
         {
           "type": "illustrates",
           "target": "data-visualization"
+        }
+      ]
+    },
+    {
+      "id": "glean",
+      "kind": "organization",
+      "label": "Glean",
+      "path": "organizations/glean.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "anthropic",
+      "kind": "organization",
+      "label": "Anthropic",
+      "path": "organizations/anthropic.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "allen-institute-for-ai",
+      "kind": "organization",
+      "label": "Allen Institute for AI (Ai2)",
+      "path": "organizations/allen-institute-for-ai.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "langchain",
+      "kind": "organization",
+      "label": "LangChain",
+      "path": "organizations/langchain.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "princeton",
+      "kind": "organization",
+      "label": "Princeton Research Computing",
+      "path": "organizations/princeton.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "harvard",
+      "kind": "organization",
+      "label": "Harvard University Research Computing and Data Services",
+      "path": "organizations/harvard.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "kitware",
+      "kind": "organization",
+      "label": "Kitware",
+      "path": "organizations/kitware.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "northeastern",
+      "kind": "organization",
+      "label": "Northeastern University",
+      "path": "organizations/northeastern.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "greenhouse-4739203005",
+      "kind": "posting",
+      "label": "AI Data Analyst",
+      "path": "jobs/greenhouse-4739203005.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "posted_by",
+          "target": "glean"
+        },
+        {
+          "type": "related_role",
+          "target": "ai-evaluation-data-analyst"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-4746908005",
+      "kind": "posting",
+      "label": "AI Engineer - Data and Evals",
+      "path": "jobs/greenhouse-4746908005.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "posted_by",
+          "target": "glean"
+        },
+        {
+          "type": "related_role",
+          "target": "ai-evaluations-engineer"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-4746915005",
+      "kind": "posting",
+      "label": "AI Engineer - Quality and Post-Training",
+      "path": "jobs/greenhouse-4746915005.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "posted_by",
+          "target": "glean"
+        },
+        {
+          "type": "related_role",
+          "target": "model-quality-and-performance-engineer"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-5198255008",
+      "kind": "posting",
+      "label": "Research Engineer, Post-Training Model Evaluations",
+      "path": "jobs/greenhouse-5198255008.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "posted_by",
+          "target": "anthropic"
+        },
+        {
+          "type": "related_role",
+          "target": "ai-evaluations-engineer"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-8054878",
+      "kind": "posting",
+      "label": "Predoctoral Young Investigator, Open Ecosystem",
+      "path": "jobs/greenhouse-8054878.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "posted_by",
+          "target": "allen-institute-for-ai"
+        },
+        {
+          "type": "related_role",
+          "target": "interpretability-research-engineer"
+        }
+      ]
+    },
+    {
+      "id": "ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "kind": "posting",
+      "label": "Frontend Engineer, AI Observability & Evals Platform",
+      "path": "jobs/ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "posted_by",
+          "target": "langchain"
+        },
+        {
+          "type": "related_role",
+          "target": "ai-observability-frontend-engineer"
+        }
+      ]
+    },
+    {
+      "id": "northeastern-computer-science",
+      "kind": "program",
+      "label": "Northeastern University · Computer Science PhD",
+      "path": "phd/northeastern-computer-science.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "offered_by",
+          "target": "northeastern"
         }
       ]
     }
