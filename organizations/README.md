@@ -2,6 +2,8 @@
 
 > The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
+Each employer profile includes locations, size where sourced, related roles and hiring evidence, and the scope of its H-1B history. [Sponsorship sources and method](sponsorship-sources.md).
+
 - [Glean](glean.md)
 - [Anthropic](anthropic.md)
 - [Allen Institute for AI (Ai2)](allen-institute-for-ai.md)
