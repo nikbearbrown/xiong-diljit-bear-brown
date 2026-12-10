@@ -1,5 +1,7 @@
 # Xiong Diljit Bear Brown · Job Search Demo
 
+[Browse the complete entry map](dictionary/README.md) · [Reuse this tracker template](dictionary/reuse-template.md)
+
 > Fictional demonstration. All records on this page are synthetic.
 
 Xiong Diljit Bear Brown is a made-up job seeker. This is a public example of an **AI Jobs tracker**, not a real résumé, a live board, or anyone’s application history.

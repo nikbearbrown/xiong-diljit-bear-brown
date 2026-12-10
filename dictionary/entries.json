@@ -1,0 +1,807 @@
+{
+  "schema_version": 1,
+  "scope": "Fictional tracker with public dictionary context; not a hiring feed.",
+  "entries": [
+    {
+      "id": "python-evaluation",
+      "kind": "skill",
+      "label": "Python Evaluation",
+      "path": "skills/python-evaluation.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "tracelens"
+        }
+      ]
+    },
+    {
+      "id": "model-error-analysis",
+      "kind": "skill",
+      "label": "Model Error Analysis",
+      "path": "skills/model-error-analysis.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "tracelens"
+        }
+      ]
+    },
+    {
+      "id": "human-ai-interface",
+      "kind": "skill",
+      "label": "Human Ai Interface",
+      "path": "skills/human-ai-interface.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "tracelens"
+        }
+      ]
+    },
+    {
+      "id": "evidence-provenance",
+      "kind": "skill",
+      "label": "Evidence Provenance",
+      "path": "skills/evidence-provenance.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "tracelens"
+        }
+      ]
+    },
+    {
+      "id": "statistical-analysis",
+      "kind": "skill",
+      "label": "Statistical Analysis",
+      "path": "skills/statistical-analysis.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "who-benefits"
+        }
+      ]
+    },
+    {
+      "id": "subgroup-error-analysis",
+      "kind": "skill",
+      "label": "Subgroup Error Analysis",
+      "path": "skills/subgroup-error-analysis.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "who-benefits"
+        }
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "kind": "skill",
+      "label": "Data Visualization",
+      "path": "skills/data-visualization.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "who-benefits"
+        },
+        {
+          "type": "illustrated_by",
+          "target": "signal-ledger"
+        }
+      ]
+    },
+    {
+      "id": "uncertainty-communication",
+      "kind": "skill",
+      "label": "Uncertainty Communication",
+      "path": "skills/uncertainty-communication.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "who-benefits"
+        }
+      ]
+    },
+    {
+      "id": "data-validation",
+      "kind": "skill",
+      "label": "Data Validation",
+      "path": "skills/data-validation.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "signal-ledger"
+        }
+      ]
+    },
+    {
+      "id": "reproducible-testing",
+      "kind": "skill",
+      "label": "Reproducible Testing",
+      "path": "skills/reproducible-testing.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "signal-ledger"
+        }
+      ]
+    },
+    {
+      "id": "observability",
+      "kind": "skill",
+      "label": "Observability",
+      "path": "skills/observability.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrated_by",
+          "target": "signal-ledger"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "kind": "knowledge",
+      "label": "Statistics",
+      "path": "knowledge/statistics.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "mathematics",
+      "kind": "knowledge",
+      "label": "Mathematics",
+      "path": "knowledge/mathematics.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "problem-sensitivity",
+      "kind": "ability",
+      "label": "Problem Sensitivity",
+      "path": "abilities/problem-sensitivity.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "written-comprehension",
+      "kind": "ability",
+      "label": "Written Comprehension",
+      "path": "abilities/written-comprehension.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "bs-computing",
+      "kind": "degree",
+      "label": "B.S. Computing",
+      "path": "credentials/bs-computing.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "awarded_by",
+          "target": "alder-coast-college"
+        }
+      ]
+    },
+    {
+      "id": "ms-computer-science-applied-ai",
+      "kind": "degree",
+      "label": "M.S. Computer Science (Applied AI)",
+      "path": "credentials/ms-computer-science-applied-ai.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "awarded_by",
+          "target": "meridian-harbor-university"
+        }
+      ]
+    },
+    {
+      "id": "python-pcap",
+      "kind": "credential",
+      "label": "PCAP: Certified Associate Python Programmer",
+      "path": "credentials/python-pcap.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "related_to",
+          "target": "python-evaluation"
+        }
+      ]
+    },
+    {
+      "id": "software-developers",
+      "kind": "occupation",
+      "label": "Software Developers",
+      "path": "occupations/software-developers.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "data-scientists",
+      "kind": "occupation",
+      "label": "Data Scientists",
+      "path": "occupations/data-scientists.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "interface-designers",
+      "kind": "occupation",
+      "label": "Web and Digital Interface Designers",
+      "path": "occupations/interface-designers.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "computer-research-scientists",
+      "kind": "occupation",
+      "label": "Computer and Information Research Scientists",
+      "path": "occupations/computer-research-scientists.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "statisticians",
+      "kind": "occupation",
+      "label": "Statisticians",
+      "path": "occupations/statisticians.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "data-warehousing-specialists",
+      "kind": "occupation",
+      "label": "Data Warehousing Specialists",
+      "path": "occupations/data-warehousing-specialists.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "research-software-engineer",
+      "kind": "role",
+      "label": "Research Software Engineer",
+      "path": "roles/research-software-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "software-developers"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "python-evaluation"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "data-validation"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "reproducible-testing"
+        }
+      ]
+    },
+    {
+      "id": "ai-evaluations-engineer",
+      "kind": "role",
+      "label": "AI Evaluations Engineer",
+      "path": "roles/ai-evaluations-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "software-developers"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "python-evaluation"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "model-error-analysis"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "reproducible-testing"
+        },
+        {
+          "type": "related_role",
+          "target": "model-quality-and-performance-engineer"
+        }
+      ]
+    },
+    {
+      "id": "model-quality-and-performance-engineer",
+      "kind": "role",
+      "label": "AI Engineer, Model Quality and Performance",
+      "path": "roles/model-quality-and-performance-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "software-developers"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "statistical-analysis"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "observability"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "reproducible-testing"
+        }
+      ]
+    },
+    {
+      "id": "human-ai-interface-engineer",
+      "kind": "role",
+      "label": "Human-AI Interface Engineer",
+      "path": "roles/human-ai-interface-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "software-developers"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "human-ai-interface"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "evidence-provenance"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "data-visualization"
+        },
+        {
+          "type": "related_role",
+          "target": "ai-observability-frontend-engineer"
+        }
+      ]
+    },
+    {
+      "id": "ai-observability-frontend-engineer",
+      "kind": "role",
+      "label": "Frontend Engineer, AI Observability & Evals Platform",
+      "path": "roles/ai-observability-frontend-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "software-developers"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "human-ai-interface"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "observability"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "data-visualization"
+        }
+      ]
+    },
+    {
+      "id": "ai-evaluation-data-analyst",
+      "kind": "role",
+      "label": "AI Evaluation Data Analyst",
+      "path": "roles/ai-evaluation-data-analyst.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "data-scientists"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "statistical-analysis"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "subgroup-error-analysis"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "uncertainty-communication"
+        }
+      ]
+    },
+    {
+      "id": "responsible-ai-specialist",
+      "kind": "role",
+      "label": "Responsible AI Specialist",
+      "path": "roles/responsible-ai-specialist.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "data-scientists"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "subgroup-error-analysis"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "evidence-provenance"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "uncertainty-communication"
+        },
+        {
+          "type": "related_role",
+          "target": "ai-evaluation-data-analyst"
+        }
+      ]
+    },
+    {
+      "id": "data-pipeline-engineer",
+      "kind": "role",
+      "label": "Data Pipeline Engineer",
+      "path": "roles/data-pipeline-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "data-warehousing-specialists"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "data-validation"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "reproducible-testing"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "observability"
+        }
+      ]
+    },
+    {
+      "id": "interpretability-research-engineer",
+      "kind": "role",
+      "label": "Interpretability Research Engineer",
+      "path": "roles/interpretability-research-engineer.md",
+      "fictional": false,
+      "relations": [
+        {
+          "type": "broader_occupation",
+          "target": "computer-research-scientists"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "python-evaluation"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "statistical-analysis"
+        },
+        {
+          "type": "uses_skill_example",
+          "target": "model-error-analysis"
+        }
+      ]
+    },
+    {
+      "id": "demo-av-101",
+      "kind": "posting",
+      "label": "DEMO-AV-101 · Research Software Engineer",
+      "path": "jobs/demo-av-101.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "instance_of_role",
+          "target": "research-software-engineer"
+        },
+        {
+          "type": "posted_by",
+          "target": "aster-vale-research-lab"
+        }
+      ]
+    },
+    {
+      "id": "demo-jl-202",
+      "kind": "posting",
+      "label": "DEMO-JL-202 · AI Evaluations Engineer",
+      "path": "jobs/demo-jl-202.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "instance_of_role",
+          "target": "ai-evaluations-engineer"
+        },
+        {
+          "type": "posted_by",
+          "target": "juniper-lantern-systems"
+        }
+      ]
+    },
+    {
+      "id": "demo-jl-203",
+      "kind": "posting",
+      "label": "DEMO-JL-203 · Software Engineer, AI Native UX",
+      "path": "jobs/demo-jl-203.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "instance_of_role",
+          "target": "human-ai-interface-engineer"
+        },
+        {
+          "type": "posted_by",
+          "target": "juniper-lantern-systems"
+        }
+      ]
+    },
+    {
+      "id": "demo-av-103",
+      "kind": "posting",
+      "label": "DEMO-AV-103 · Evaluation Data Analyst, Agentic Search",
+      "path": "jobs/demo-av-103.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "instance_of_role",
+          "target": "ai-evaluation-data-analyst"
+        },
+        {
+          "type": "posted_by",
+          "target": "aster-vale-research-lab"
+        }
+      ]
+    },
+    {
+      "id": "demo-av-104",
+      "kind": "posting",
+      "label": "DEMO-AV-104 · Responsible AI Specialist",
+      "path": "jobs/demo-av-104.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "instance_of_role",
+          "target": "responsible-ai-specialist"
+        },
+        {
+          "type": "posted_by",
+          "target": "aster-vale-research-lab"
+        }
+      ]
+    },
+    {
+      "id": "demo-av-102",
+      "kind": "posting",
+      "label": "DEMO-AV-102 · Data Pipeline Engineer",
+      "path": "jobs/demo-av-102.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "instance_of_role",
+          "target": "data-pipeline-engineer"
+        },
+        {
+          "type": "posted_by",
+          "target": "aster-vale-research-lab"
+        }
+      ]
+    },
+    {
+      "id": "alder-coast-college",
+      "kind": "organization",
+      "label": "Alder Coast College",
+      "path": "organizations/alder-coast-college.md",
+      "fictional": true,
+      "relations": []
+    },
+    {
+      "id": "aster-vale-research-lab",
+      "kind": "organization",
+      "label": "Aster Vale Research Lab",
+      "path": "organizations/aster-vale-research-lab.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "example_posting",
+          "target": "demo-av-101"
+        },
+        {
+          "type": "example_posting",
+          "target": "demo-av-103"
+        },
+        {
+          "type": "example_posting",
+          "target": "demo-av-104"
+        },
+        {
+          "type": "example_posting",
+          "target": "demo-av-102"
+        }
+      ]
+    },
+    {
+      "id": "juniper-lantern-systems",
+      "kind": "organization",
+      "label": "Juniper Lantern Systems",
+      "path": "organizations/juniper-lantern-systems.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "example_posting",
+          "target": "demo-jl-202"
+        },
+        {
+          "type": "example_posting",
+          "target": "demo-jl-203"
+        }
+      ]
+    },
+    {
+      "id": "kitewater-instrumentation",
+      "kind": "organization",
+      "label": "Kitewater Instrumentation",
+      "path": "organizations/kitewater-instrumentation.md",
+      "fictional": true,
+      "relations": []
+    },
+    {
+      "id": "meridian-harbor-university",
+      "kind": "organization",
+      "label": "Meridian Harbor University",
+      "path": "organizations/meridian-harbor-university.md",
+      "fictional": true,
+      "relations": []
+    },
+    {
+      "id": "mossglass-civic-analytics",
+      "kind": "organization",
+      "label": "Mossglass Civic Analytics",
+      "path": "organizations/mossglass-civic-analytics.md",
+      "fictional": true,
+      "relations": []
+    },
+    {
+      "id": "reproducible-data-systems",
+      "kind": "course",
+      "label": "Reproducible Data Systems",
+      "path": "courses/reproducible-data-systems.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "practices",
+          "target": "data-validation"
+        },
+        {
+          "type": "practices",
+          "target": "reproducible-testing"
+        }
+      ]
+    },
+    {
+      "id": "experimental-evaluation",
+      "kind": "course",
+      "label": "Experimental Evaluation",
+      "path": "courses/experimental-evaluation.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "practices",
+          "target": "python-evaluation"
+        },
+        {
+          "type": "practices",
+          "target": "statistical-analysis"
+        }
+      ]
+    },
+    {
+      "id": "meridian-harbor-computing",
+      "kind": "program",
+      "label": "Meridian Harbor University · Computing PhD",
+      "path": "phd/meridian-harbor-computing.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "offered_by",
+          "target": "meridian-harbor-university"
+        }
+      ]
+    },
+    {
+      "id": "tracelens",
+      "kind": "portfolio-evidence",
+      "label": "TraceLens · Evidence and review interface",
+      "path": "portfolio/tracelens.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrates",
+          "target": "python-evaluation"
+        },
+        {
+          "type": "illustrates",
+          "target": "model-error-analysis"
+        },
+        {
+          "type": "illustrates",
+          "target": "human-ai-interface"
+        },
+        {
+          "type": "illustrates",
+          "target": "evidence-provenance"
+        }
+      ]
+    },
+    {
+      "id": "who-benefits",
+      "kind": "portfolio-evidence",
+      "label": "Who Benefits? · Errors and review workload",
+      "path": "portfolio/who-benefits.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrates",
+          "target": "statistical-analysis"
+        },
+        {
+          "type": "illustrates",
+          "target": "subgroup-error-analysis"
+        },
+        {
+          "type": "illustrates",
+          "target": "data-visualization"
+        },
+        {
+          "type": "illustrates",
+          "target": "uncertainty-communication"
+        }
+      ]
+    },
+    {
+      "id": "signal-ledger",
+      "kind": "portfolio-evidence",
+      "label": "Signal Ledger · Data-quality dashboard",
+      "path": "portfolio/signal-ledger.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrates",
+          "target": "data-validation"
+        },
+        {
+          "type": "illustrates",
+          "target": "reproducible-testing"
+        },
+        {
+          "type": "illustrates",
+          "target": "observability"
+        },
+        {
+          "type": "illustrates",
+          "target": "data-visualization"
+        }
+      ]
+    }
+  ]
+}

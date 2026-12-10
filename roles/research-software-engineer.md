@@ -42,3 +42,17 @@ These are organization discovery leads, not verified vacancies, sponsorship evid
 ## In Xiong’s fictional tracker
 
 [Software Developers occupation](../occupations/software-developers.md) · [Aster Vale example job](../jobs/demo-av-101.md) · [Reproducible Data Systems example course](../courses/reproducible-data-systems.md).
+
+## Entry relationships
+
+**Definition:** Build reproducible software and environments for research.  
+**Broader occupation for the sense used here:** [Software Developers](../occupations/software-developers.md).   
+**Related role entries:** No additional subtype or exact synonym asserted here.
+
+**Practical skills:** [Python Evaluation](../skills/python-evaluation.md), [Data Validation](../skills/data-validation.md), [Reproducible Testing](../skills/reproducible-testing.md).  
+**Foundations:** [Statistics](../knowledge/statistics.md) · [Problem Sensitivity](../abilities/problem-sensitivity.md).  
+**Degrees and certifications:** [Fictional M.S. Applied AI](../credentials/ms-computer-science-applied-ai.md) is relevant training context; it is not a claim of completion or an employer requirement. [PCAP](../credentials/python-pcap.md) is an optional programming credential example, not something Xiong claims.
+
+**Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/research-software-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
+
+**Fictional examples:** [Aster Vale Research Lab](../organizations/aster-vale-research-lab.md) · [DEMO-AV-101 · Research Software Engineer](../jobs/demo-av-101.md) · [Reproducible Data Systems](../courses/reproducible-data-systems.md).

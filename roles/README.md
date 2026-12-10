@@ -1,12 +1,13 @@
 # Roles
 
-> Fictional demonstration. All records on this page are synthetic.
+[Full entry map](../dictionary/README.md). This is a fictional tracker with separately identified public career context.
 
-- [Research Software Engineer](research-software-engineer.md): makes research pipelines repeatable.
-- [AI Evaluations Engineer](ai-evaluations-engineer.md): designs checks that expose model failure.
-
-- [Human-AI Interface Engineer](human-ai-interface-engineer.md): make AI actions, explanations, and uncertainty inspectable.
-- [AI Evaluation Data Analyst](ai-evaluation-data-analyst.md): measure model errors and how effects differ across groups.
-- [Responsible AI Specialist](responsible-ai-specialist.md): examine risks, oversight, and impacts before deployment.
-
-The first-choice search uses **AI Evals Engineer** and **AI Engineer, Model Quality and Performance**. The titles are career directions drawn from the course role lists; the linked job ads are invented.
+- [Research Software Engineer](research-software-engineer.md)
+- [AI Evaluations Engineer](ai-evaluations-engineer.md)
+- [AI Engineer, Model Quality and Performance](model-quality-and-performance-engineer.md)
+- [Human-AI Interface Engineer](human-ai-interface-engineer.md)
+- [Frontend Engineer, AI Observability & Evals Platform](ai-observability-frontend-engineer.md)
+- [AI Evaluation Data Analyst](ai-evaluation-data-analyst.md)
+- [Responsible AI Specialist](responsible-ai-specialist.md)
+- [Data Pipeline Engineer](data-pipeline-engineer.md)
+- [Interpretability Research Engineer](interpretability-research-engineer.md)

@@ -9,3 +9,7 @@
 **What’s missing:** An independent label check and a comparison that controls how cases reached the two workflows. The fixture shows a difference in observed errors; it does not prove bias or an effect caused by AI.
 
 **Relevant roles:** [AI Evaluation Data Analyst](../roles/ai-evaluation-data-analyst.md) and [Responsible AI Specialist](../roles/responsible-ai-specialist.md).
+
+## Entry relationships
+
+**Fictional work sample.** Demonstrated in the scenario: [Statistical Analysis](../skills/statistical-analysis.md), [Subgroup Error Analysis](../skills/subgroup-error-analysis.md), [Data Visualization](../skills/data-visualization.md), [Uncertainty Communication](../skills/uncertainty-communication.md). Practice or project evidence is not a credential or employer endorsement.
