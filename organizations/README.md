@@ -1,10 +1,12 @@
-# Organizations
+# Real organizations
 
-[Full entry map](../dictionary/README.md). This is a fictional tracker with separately identified public career context.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-- [Alder Coast College](alder-coast-college.md)
-- [Aster Vale Research Lab](aster-vale-research-lab.md)
-- [Juniper Lantern Systems](juniper-lantern-systems.md)
-- [Kitewater Instrumentation](kitewater-instrumentation.md)
-- [Meridian Harbor University](meridian-harbor-university.md)
-- [Mossglass Civic Analytics](mossglass-civic-analytics.md)
+- [Glean](glean.md)
+- [Anthropic](anthropic.md)
+- [Allen Institute for AI (Ai2)](allen-institute-for-ai.md)
+- [LangChain](langchain.md)
+- [Princeton Research Computing](princeton.md)
+- [Harvard University Research Computing and Data Services](harvard.md)
+- [Kitware](kitware.md)
+- [Northeastern University](northeastern.md)

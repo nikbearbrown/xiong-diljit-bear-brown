@@ -1,0 +1,137 @@
+{
+  "reviewed_on": "2026-12-10",
+  "postings": [
+    {
+      "id": "greenhouse-4739203005",
+      "organization_id": "glean",
+      "organization": "Glean",
+      "provider": "greenhouse",
+      "board": "gleanwork",
+      "source_id": "4739203005",
+      "title": "AI Data Analyst",
+      "location": "Bangalore, India",
+      "related_role": "ai-evaluation-data-analyst",
+      "triage": "Geography check",
+      "employer_signal": "Requires 3–5 years in labeling, analysis, QA or related work. SQL and structured qualitative analysis are relevant.",
+      "tags": [
+        "model-error-analysis",
+        "statistical-analysis"
+      ],
+      "gaps": [
+        "Experience threshold not shown by the sample résumé",
+        "U.S.-first search: Bangalore is out of scope",
+        "No independently reviewed labeling sample"
+      ]
+    },
+    {
+      "id": "greenhouse-4746908005",
+      "organization_id": "glean",
+      "organization": "Glean",
+      "provider": "greenhouse",
+      "board": "gleanwork",
+      "source_id": "4746908005",
+      "title": "AI Engineer - Data and Evals",
+      "location": "San Francisco Bay Area",
+      "related_role": "ai-evaluations-engineer",
+      "triage": "Stretch",
+      "employer_signal": "The posting asks for 5+ years of engineering, backend fundamentals and production-scale evaluation or experimentation.",
+      "tags": [
+        "python-evaluation",
+        "observability",
+        "model-error-analysis"
+      ],
+      "gaps": [
+        "No evidence of five years or production eval infrastructure",
+        "Prototype trace work is not production scale"
+      ]
+    },
+    {
+      "id": "greenhouse-4746915005",
+      "organization_id": "glean",
+      "organization": "Glean",
+      "provider": "greenhouse",
+      "board": "gleanwork",
+      "source_id": "4746915005",
+      "title": "AI Engineer - Quality and Post-Training",
+      "location": "San Francisco Bay Area",
+      "related_role": "model-quality-and-performance-engineer",
+      "triage": "Stretch",
+      "employer_signal": "The posting asks for 5+ years in AI/ML engineering and a record of shipping production ML.",
+      "tags": [
+        "python-evaluation",
+        "statistical-analysis",
+        "observability"
+      ],
+      "gaps": [
+        "No evidence of five years or shipped production ML",
+        "No documented model post-training experiment"
+      ]
+    },
+    {
+      "id": "greenhouse-5198255008",
+      "organization_id": "anthropic",
+      "organization": "Anthropic",
+      "provider": "greenhouse",
+      "board": "anthropic",
+      "source_id": "5198255008",
+      "title": "Research Engineer, Post-Training Model Evaluations",
+      "location": "San Francisco, CA | Seattle, WA",
+      "related_role": "ai-evaluations-engineer",
+      "triage": "Stretch",
+      "employer_signal": "The work involves trustworthy model-quality measurements, evaluation operations and regression investigation; exact experience varies by level.",
+      "tags": [
+        "python-evaluation",
+        "statistical-analysis",
+        "model-error-analysis"
+      ],
+      "gaps": [
+        "No evidence of evaluating trained models at production scale",
+        "No independent evidence of experience level"
+      ]
+    },
+    {
+      "id": "greenhouse-8054878",
+      "organization_id": "allen-institute-for-ai",
+      "organization": "Allen Institute for AI (Ai2)",
+      "provider": "greenhouse",
+      "board": "thealleninstitute",
+      "source_id": "8054878",
+      "title": "Predoctoral Young Investigator, Open Ecosystem",
+      "location": "Seattle, WA",
+      "related_role": "interpretability-research-engineer",
+      "triage": "Best next check",
+      "employer_signal": "The post describes an early-career language-model research bridge for people with relevant undergraduate or graduate education who plan to pursue a PhD.",
+      "tags": [
+        "python-evaluation",
+        "reproducible-testing",
+        "statistical-analysis"
+      ],
+      "gaps": [
+        "Confirm PhD timeline and on-site availability",
+        "Prepare a research sample another person has reproduced"
+      ]
+    },
+    {
+      "id": "ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "organization_id": "langchain",
+      "organization": "LangChain",
+      "provider": "ashby",
+      "board": "langchain",
+      "source_id": "f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "title": "Frontend Engineer, AI Observability & Evals Platform",
+      "location": "San Francisco, CA",
+      "related_role": "ai-observability-frontend-engineer",
+      "triage": "Portfolio match; verify level",
+      "employer_signal": "The work is frontend development for LangSmith observability, testing and debugging.",
+      "tags": [
+        "human-ai-interface",
+        "observability",
+        "data-visualization"
+      ],
+      "gaps": [
+        "No independently observed usability test",
+        "Verify production frontend scope, level and location with the employer"
+      ]
+    }
+  ]
+}

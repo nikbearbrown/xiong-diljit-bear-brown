@@ -6,7 +6,6 @@
 **Work:** Build interfaces that show what an AI system did, expose evidence and uncertainty, and let a person intervene.  
 **Evidence to show:** An accessible interface and a task where a reviewer catches a weak answer.  
 **Xiong’s fit and gap:** [TraceLens](../portfolio/tracelens.md) is prototype evidence; independent usability testing is missing.  
-**Example:** [Juniper Lantern posting](../jobs/demo-jl-203.md).
 
 ## Entry relationships
 
@@ -20,4 +19,7 @@
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/ai-native-ux-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** [Juniper Lantern Systems](../organizations/juniper-lantern-systems.md) · [DEMO-JL-203 · Software Engineer, AI Native UX](../jobs/demo-jl-203.md) · No fictional course linked.
+
+## Real postings in the test run
+
+No direct requisition in this snapshot. See the sourced public organization and career context above or the Jobs Map profile.

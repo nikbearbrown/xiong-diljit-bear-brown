@@ -5,7 +5,7 @@
       "application_id": "demo-app-1",
       "posting": {
         "posting_id": "demo-av-101",
-        "organization": "Aster Vale Research Lab",
+        "organization": "Fixture employer",
         "title": "Research Software Engineer",
         "page": "jobs/demo-av-101.md"
       },
@@ -36,7 +36,7 @@
       "application_id": "demo-app-2",
       "posting": {
         "posting_id": "demo-jl-202",
-        "organization": "Juniper Lantern Systems",
+        "organization": "Fixture employer",
         "title": "AI Evaluations Engineer",
         "page": "jobs/demo-jl-202.md"
       },

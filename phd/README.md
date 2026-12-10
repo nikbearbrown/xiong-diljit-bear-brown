@@ -1,5 +1,5 @@
-# PhD paths
+# Public graduate program reference
 
-> Fictional demonstration. All records on this page are synthetic.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-- [Meridian Harbor University · Computing PhD](meridian-harbor-computing.md): research study, not a job.
+- [Northeastern Computer Science PhD](northeastern-computer-science.md) · graduate study, not an opening or application.

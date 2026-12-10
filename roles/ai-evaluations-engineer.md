@@ -8,7 +8,6 @@
 **Knowledge:** Measurement, sampling, and error analysis.  
 **Abilities:** Spot flawed proxies and communicate uncertainty.  
 **Experience:** Evidence of a test report with failure examples. Credential expectations vary by posting.  
-**See:** [Occupation](../occupations/software-developers.md), [Juniper posting](../jobs/demo-jl-202.md), [evaluation course](../courses/experimental-evaluation.md).
 
 **Xiong’s evidence:** [TraceLens](../portfolio/tracelens.md), a fictional work sample that separates failure evidence from a model’s own claims. A held-out set with independent reviewers is the next portfolio step.
 
@@ -24,4 +23,8 @@
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/ai-evaluations-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** [Juniper Lantern Systems](../organizations/juniper-lantern-systems.md) · [DEMO-JL-202 · AI Evaluations Engineer](../jobs/demo-jl-202.md) · [Experimental Evaluation](../courses/experimental-evaluation.md).
+
+## Real postings in the test run
+
+- [Glean: AI Engineer - Data and Evals](../jobs/greenhouse-4746908005.md)
+- [Anthropic: Research Engineer, Post-Training Model Evaluations](../jobs/greenhouse-5198255008.md)

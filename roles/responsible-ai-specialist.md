@@ -6,7 +6,6 @@
 **Work:** Define evaluation questions around fairness, oversight and accountability; document who can intervene and what evidence is needed to ship.  
 **Evidence to show:** Explicit tradeoffs, reviewed subgroup analysis, and a decision log.  
 **Xiong’s fit and gap:** [Who Benefits?](../portfolio/who-benefits.md) and [TraceLens](../portfolio/tracelens.md) provide a starting point; policy or formal governance ownership is not established.  
-**Example:** [Aster Vale posting](../jobs/demo-av-104.md).
 
 ## Entry relationships
 
@@ -20,4 +19,7 @@
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/responsible-ai-specialist.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** [Aster Vale Research Lab](../organizations/aster-vale-research-lab.md) · [DEMO-AV-104 · Responsible AI Specialist](../jobs/demo-av-104.md) · [Experimental Evaluation](../courses/experimental-evaluation.md).
+
+## Real postings in the test run
+
+No direct requisition in this snapshot. See the sourced public organization and career context above or the Jobs Map profile.

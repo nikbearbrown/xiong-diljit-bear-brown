@@ -1,0 +1,247 @@
+{
+  "fictional_applicant": true,
+  "real_employer_feeds": true,
+  "observed_at_utc": "2026-12-10T03:26:46+00:00",
+  "checked_postings": 6,
+  "checked_boards": 4,
+  "results": [
+    {
+      "id": "greenhouse-4739203005",
+      "organization_id": "glean",
+      "organization": "Glean",
+      "provider": "greenhouse",
+      "board": "gleanwork",
+      "source_id": "4739203005",
+      "title": "AI Data Analyst",
+      "location": "Bangalore, India",
+      "related_role": "ai-evaluation-data-analyst",
+      "triage": "Geography check",
+      "employer_signal": "Requires 3–5 years in labeling, analysis, QA or related work. SQL and structured qualitative analysis are relevant.",
+      "tags": [
+        "model-error-analysis",
+        "statistical-analysis"
+      ],
+      "gaps": [
+        "Experience threshold not shown by the sample résumé",
+        "U.S.-first search: Bangalore is out of scope",
+        "No independently reviewed labeling sample"
+      ],
+      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
+      "posting_status": "listed_at_check",
+      "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739203005",
+      "provider_revision": "2026-10-20T12:21:38-04:00",
+      "portfolio_signals": {
+        "model-error-analysis": [
+          "portfolio/tracelens.md"
+        ],
+        "statistical-analysis": [
+          "portfolio/who-benefits.md"
+        ]
+      },
+      "unshown_tags": [],
+      "application_status": "not_applied"
+    },
+    {
+      "id": "greenhouse-4746908005",
+      "organization_id": "glean",
+      "organization": "Glean",
+      "provider": "greenhouse",
+      "board": "gleanwork",
+      "source_id": "4746908005",
+      "title": "AI Engineer - Data and Evals",
+      "location": "San Francisco Bay Area",
+      "related_role": "ai-evaluations-engineer",
+      "triage": "Stretch",
+      "employer_signal": "The posting asks for 5+ years of engineering, backend fundamentals and production-scale evaluation or experimentation.",
+      "tags": [
+        "python-evaluation",
+        "observability",
+        "model-error-analysis"
+      ],
+      "gaps": [
+        "No evidence of five years or production eval infrastructure",
+        "Prototype trace work is not production scale"
+      ],
+      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
+      "posting_status": "listed_at_check",
+      "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746908005",
+      "provider_revision": "2026-10-22T20:15:03-04:00",
+      "portfolio_signals": {
+        "python-evaluation": [
+          "portfolio/tracelens.md"
+        ],
+        "observability": [
+          "portfolio/signal-ledger.md"
+        ],
+        "model-error-analysis": [
+          "portfolio/tracelens.md"
+        ]
+      },
+      "unshown_tags": [],
+      "application_status": "not_applied"
+    },
+    {
+      "id": "greenhouse-4746915005",
+      "organization_id": "glean",
+      "organization": "Glean",
+      "provider": "greenhouse",
+      "board": "gleanwork",
+      "source_id": "4746915005",
+      "title": "AI Engineer - Quality and Post-Training",
+      "location": "San Francisco Bay Area",
+      "related_role": "model-quality-and-performance-engineer",
+      "triage": "Stretch",
+      "employer_signal": "The posting asks for 5+ years in AI/ML engineering and a record of shipping production ML.",
+      "tags": [
+        "python-evaluation",
+        "statistical-analysis",
+        "observability"
+      ],
+      "gaps": [
+        "No evidence of five years or shipped production ML",
+        "No documented model post-training experiment"
+      ],
+      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
+      "posting_status": "listed_at_check",
+      "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746915005",
+      "provider_revision": "2026-10-22T20:15:24-04:00",
+      "portfolio_signals": {
+        "python-evaluation": [
+          "portfolio/tracelens.md"
+        ],
+        "statistical-analysis": [
+          "portfolio/who-benefits.md"
+        ],
+        "observability": [
+          "portfolio/signal-ledger.md"
+        ]
+      },
+      "unshown_tags": [],
+      "application_status": "not_applied"
+    },
+    {
+      "id": "greenhouse-5198255008",
+      "organization_id": "anthropic",
+      "organization": "Anthropic",
+      "provider": "greenhouse",
+      "board": "anthropic",
+      "source_id": "5198255008",
+      "title": "Research Engineer, Post-Training Model Evaluations",
+      "location": "San Francisco, CA | Seattle, WA",
+      "related_role": "ai-evaluations-engineer",
+      "triage": "Stretch",
+      "employer_signal": "The work involves trustworthy model-quality measurements, evaluation operations and regression investigation; exact experience varies by level.",
+      "tags": [
+        "python-evaluation",
+        "statistical-analysis",
+        "model-error-analysis"
+      ],
+      "gaps": [
+        "No evidence of evaluating trained models at production scale",
+        "No independent evidence of experience level"
+      ],
+      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+      "posting_status": "listed_at_check",
+      "official_posting_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+      "provider_revision": "2026-12-01T13:29:50-05:00",
+      "portfolio_signals": {
+        "python-evaluation": [
+          "portfolio/tracelens.md"
+        ],
+        "statistical-analysis": [
+          "portfolio/who-benefits.md"
+        ],
+        "model-error-analysis": [
+          "portfolio/tracelens.md"
+        ]
+      },
+      "unshown_tags": [],
+      "application_status": "not_applied"
+    },
+    {
+      "id": "greenhouse-8054878",
+      "organization_id": "allen-institute-for-ai",
+      "organization": "Allen Institute for AI (Ai2)",
+      "provider": "greenhouse",
+      "board": "thealleninstitute",
+      "source_id": "8054878",
+      "title": "Predoctoral Young Investigator, Open Ecosystem",
+      "location": "Seattle, WA",
+      "related_role": "interpretability-research-engineer",
+      "triage": "Best next check",
+      "employer_signal": "The post describes an early-career language-model research bridge for people with relevant undergraduate or graduate education who plan to pursue a PhD.",
+      "tags": [
+        "python-evaluation",
+        "reproducible-testing",
+        "statistical-analysis"
+      ],
+      "gaps": [
+        "Confirm PhD timeline and on-site availability",
+        "Prepare a research sample another person has reproduced"
+      ],
+      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/thealleninstitute/jobs",
+      "posting_status": "listed_at_check",
+      "official_posting_url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878",
+      "provider_revision": "2026-10-16T17:31:39-04:00",
+      "portfolio_signals": {
+        "python-evaluation": [
+          "portfolio/tracelens.md"
+        ],
+        "reproducible-testing": [
+          "portfolio/signal-ledger.md"
+        ],
+        "statistical-analysis": [
+          "portfolio/who-benefits.md"
+        ]
+      },
+      "unshown_tags": [],
+      "application_status": "not_applied"
+    },
+    {
+      "id": "ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "organization_id": "langchain",
+      "organization": "LangChain",
+      "provider": "ashby",
+      "board": "langchain",
+      "source_id": "f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "title": "Frontend Engineer, AI Observability & Evals Platform",
+      "location": "San Francisco, CA",
+      "related_role": "ai-observability-frontend-engineer",
+      "triage": "Portfolio match; verify level",
+      "employer_signal": "The work is frontend development for LangSmith observability, testing and debugging.",
+      "tags": [
+        "human-ai-interface",
+        "observability",
+        "data-visualization"
+      ],
+      "gaps": [
+        "No independently observed usability test",
+        "Verify production frontend scope, level and location with the employer"
+      ],
+      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/langchain",
+      "posting_status": "listed_at_check",
+      "official_posting_url": "https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "provider_revision": "2026-08-12T01:29:10.739+00:00",
+      "portfolio_signals": {
+        "human-ai-interface": [
+          "portfolio/tracelens.md"
+        ],
+        "observability": [
+          "portfolio/signal-ledger.md"
+        ],
+        "data-visualization": [
+          "portfolio/who-benefits.md",
+          "portfolio/signal-ledger.md"
+        ]
+      },
+      "unshown_tags": [],
+      "application_status": "not_applied"
+    }
+  ]
+}

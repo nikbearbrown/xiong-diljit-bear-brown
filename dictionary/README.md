@@ -1,8 +1,8 @@
 # Xiong’s entry map
 
-This is the worked example for a private tracker. The person, organizations in the scenario, postings, courses, applications and portfolio evidence are fictional. Occupation codes and linked public evidence are real context, not feed records.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-[Machine-readable entry map](entries.json) · [How to adapt this template](reuse-template.md)
+[Machine-readable map](entries.json) · [Reuse guide](reuse-template.md)
 
 ## Skill
 
@@ -58,35 +58,37 @@ This is the worked example for a private tracker. The person, organizations in t
 - [Data Pipeline Engineer](../roles/data-pipeline-engineer.md)
 - [Interpretability Research Engineer](../roles/interpretability-research-engineer.md)
 
-## Posting
-
-- [DEMO-AV-101 · Research Software Engineer](../jobs/demo-av-101.md)
-- [DEMO-JL-202 · AI Evaluations Engineer](../jobs/demo-jl-202.md)
-- [DEMO-JL-203 · Software Engineer, AI Native UX](../jobs/demo-jl-203.md)
-- [DEMO-AV-103 · Evaluation Data Analyst, Agentic Search](../jobs/demo-av-103.md)
-- [DEMO-AV-104 · Responsible AI Specialist](../jobs/demo-av-104.md)
-- [DEMO-AV-102 · Data Pipeline Engineer](../jobs/demo-av-102.md)
-
-## Organization
-
-- [Alder Coast College](../organizations/alder-coast-college.md)
-- [Aster Vale Research Lab](../organizations/aster-vale-research-lab.md)
-- [Juniper Lantern Systems](../organizations/juniper-lantern-systems.md)
-- [Kitewater Instrumentation](../organizations/kitewater-instrumentation.md)
-- [Meridian Harbor University](../organizations/meridian-harbor-university.md)
-- [Mossglass Civic Analytics](../organizations/mossglass-civic-analytics.md)
-
 ## Course
 
-- [Reproducible Data Systems](../courses/reproducible-data-systems.md)
-- [Experimental Evaluation](../courses/experimental-evaluation.md)
-
-## Program
-
-- [Meridian Harbor University · Computing PhD](../phd/meridian-harbor-computing.md)
+- [INFO 7390 · Advances in Data Sciences and Architecture](../courses/reproducible-data-systems.md)
+- [CSYE 7380 · Theory and Practical Applications of AI Generative Modeling](../courses/experimental-evaluation.md)
 
 ## Portfolio Evidence
 
 - [TraceLens · Evidence and review interface](../portfolio/tracelens.md)
 - [Who Benefits? · Errors and review workload](../portfolio/who-benefits.md)
 - [Signal Ledger · Data-quality dashboard](../portfolio/signal-ledger.md)
+
+## Organization
+
+- [Glean](../organizations/glean.md)
+- [Anthropic](../organizations/anthropic.md)
+- [Allen Institute for AI (Ai2)](../organizations/allen-institute-for-ai.md)
+- [LangChain](../organizations/langchain.md)
+- [Princeton Research Computing](../organizations/princeton.md)
+- [Harvard University Research Computing and Data Services](../organizations/harvard.md)
+- [Kitware](../organizations/kitware.md)
+- [Northeastern University](../organizations/northeastern.md)
+
+## Posting
+
+- [AI Data Analyst](../jobs/greenhouse-4739203005.md)
+- [AI Engineer - Data and Evals](../jobs/greenhouse-4746908005.md)
+- [AI Engineer - Quality and Post-Training](../jobs/greenhouse-4746915005.md)
+- [Research Engineer, Post-Training Model Evaluations](../jobs/greenhouse-5198255008.md)
+- [Predoctoral Young Investigator, Open Ecosystem](../jobs/greenhouse-8054878.md)
+- [Frontend Engineer, AI Observability & Evals Platform](../jobs/ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c.md)
+
+## Program
+
+- [Northeastern University · Computer Science PhD](../phd/northeastern-computer-science.md)

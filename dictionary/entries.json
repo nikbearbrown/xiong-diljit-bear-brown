@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "Fictional tracker with public dictionary context; not a hiring feed.",
+  "scope": "Fictional applicant and portfolio; real public job, organization, course, and program references.",
   "entries": [
     {
       "id": "python-evaluation",
@@ -187,12 +187,7 @@
       "label": "B.S. Computing",
       "path": "credentials/bs-computing.md",
       "fictional": true,
-      "relations": [
-        {
-          "type": "awarded_by",
-          "target": "alder-coast-college"
-        }
-      ]
+      "relations": []
     },
     {
       "id": "ms-computer-science-applied-ai",
@@ -200,12 +195,7 @@
       "label": "M.S. Computer Science (Applied AI)",
       "path": "credentials/ms-computer-science-applied-ai.md",
       "fictional": true,
-      "relations": [
-        {
-          "type": "awarded_by",
-          "target": "meridian-harbor-university"
-        }
-      ]
+      "relations": []
     },
     {
       "id": "python-pcap",
@@ -684,9 +674,9 @@
     {
       "id": "reproducible-data-systems",
       "kind": "course",
-      "label": "Reproducible Data Systems",
+      "label": "INFO 7390 · Advances in Data Sciences and Architecture",
       "path": "courses/reproducible-data-systems.md",
-      "fictional": true,
+      "fictional": false,
       "relations": [
         {
           "type": "practices",
@@ -701,9 +691,9 @@
     {
       "id": "experimental-evaluation",
       "kind": "course",
-      "label": "Experimental Evaluation",
+      "label": "CSYE 7380 · Theory and Practical Applications of AI Generative Modeling",
       "path": "courses/experimental-evaluation.md",
-      "fictional": true,
+      "fictional": false,
       "relations": [
         {
           "type": "practices",

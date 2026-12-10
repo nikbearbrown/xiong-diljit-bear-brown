@@ -9,16 +9,16 @@ I want to build AI that people can inspect, then measure what changes when they 
 
 ## Education
 
-- **M.S. in Computer Science, applied AI concentration**, Meridian Harbor University (fictional), expected 2027. Focus: machine learning, statistical inference, human–computer interaction, and responsible AI.
-- **B.S. in Computing**, Alder Coast College (fictional), 2024. Focus: algorithms, probability, databases, and web applications.
+- **M.S. in Computer Science, applied AI concentration**, fictional history; institution not specified, expected 2027. Focus: machine learning, statistical inference, human–computer interaction, and responsible AI.
+- **B.S. in Computing**, fictional history; institution not specified, 2024. Focus: algorithms, probability, databases, and web applications.
 
 ## Experience
 
-**Applied AI Engineering Co-op · Mossglass Civic Analytics (fictional), 2026**
+**Applied AI Engineering Co-op · fictional history; employer not specified, 2026**
 - Built a Python evaluation harness for a document assistant. Kept a simple baseline, checked whether answers were supported by the cited source, and logged failures separately from successful runs.
 - Designed a React review screen that shows evidence, uncertainty, and whether an answer needs human review. Kept the review decision in human hands.
 
-**Software & Data Engineering Intern · Kitewater Instrumentation (fictional), 2025**
+**Software & Data Engineering Intern · fictional history; employer not specified, 2025**
 - Built tests for a sensor-data pipeline that rejected records with missing units and quarantined duplicates.
 - Made a dashboard that distinguished missing readings from zero readings. Documented what could be reproduced from the fixture and what needed a source check.
 

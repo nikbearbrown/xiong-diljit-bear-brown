@@ -102,12 +102,12 @@ def main():
     p.add_argument("--scenario-day", type=int)
     p.add_argument("--output", type=Path, default=ROOT / "out")
     args = p.parse_args()
-    scenario = load("fixtures/scenario.json")
+    scenario = load("tests/fixtures/scenario.json")
     day = args.scenario_day
     if day is None:
         anchor = date.fromisoformat(scenario["anchor_utc"])
         day = (datetime.now(timezone.utc).date() - anchor).days % len(scenario["days"])
-    report = replay(scenario, load("applications/history.example.json"), day)
+    report = replay(scenario, load("tests/fixtures/history.example.json"), day)
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
     text = render(report)

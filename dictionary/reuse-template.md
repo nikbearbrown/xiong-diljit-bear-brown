@@ -1,7 +1,8 @@
-# Reuse this pattern in a private tracker
+# Reuse this pattern in a private job tracker
 
-1. Create stable local IDs and pages for each target role, broader occupation, organization, posting, relevant course/program, capability, and credential. Keep a compact links index and a machine-readable entry list.
-2. Lead each page with the definition, entry type, and evidence status. A narrower role is a type of occupation; a posting is an instance of a role. Put SOC/O*NET-SOC on the occupation reference. Separate exact aliases from related search terms.
-3. Link [the Jobs Map entry format](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/entry-format.md) and reuse canonical Lexicon links. Explain the relevance of capabilities, qualifications and organizations. Mark education as typical, preferred, or required only when the named source supports that exact claim.
-4. Keep sourced occupation-level Shape of Work measures separate from a role or employer claim. Date all posting observations, and do not turn lack of visibility into a confirmed closure. Prepare personal gap analysis and application history locally.
-5. Keep real résumé and application event files out of public repos. Public demonstration data should be synthetic from the outset, not copied from private trackers.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
+
+1. Create or import the applicant profile privately. Keep the public tutorial candidate fictional and never upload a private résumé or application log.
+2. Use the Jobs Map to discover real organizations and roles. Follow official employer boards to locate exact postings. Store the source ID, URL, and date checked; keep public summaries short and attributable.
+3. Compare locally using the [AI Jobs skill](https://github.com/nikbearbrown/ai-jobs/blob/main/skills/personal-job-search/SKILL.md). Show which claim in the profile supports a capability and what experience or requirements are still unshown.
+4. Record applications only when the person actually submits them. Do not confuse a listing’s disappearance with rejection or closure.

@@ -16,4 +16,7 @@ Measure changes in model quality and separate them from changes in latency or co
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/ai-model-quality-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** No fictional organization linked · No fictional posting linked · [Experimental Evaluation](../courses/experimental-evaluation.md).
+
+## Real postings in the test run
+
+- [Glean: AI Engineer - Quality and Post-Training](../jobs/greenhouse-4746915005.md)

@@ -7,34 +7,34 @@
   "education": [
     {
       "degree": "M.S. Computer Science (Applied AI)",
-      "institution": "Meridian Harbor University",
       "status": "expected",
-      "year": 2027
+      "year": 2027,
+      "institution_note": "No named school in this fictional profile."
     },
     {
       "degree": "B.S. Computing",
-      "institution": "Alder Coast College",
       "status": "completed",
-      "year": 2024
+      "year": 2024,
+      "institution_note": "No named school in this fictional profile."
     }
   ],
   "experience": [
     {
       "title": "Applied AI Engineering Co-op",
-      "organization": "Mossglass Civic Analytics",
       "year": 2026,
       "evidence_ids": [
         "tracelens",
         "who-benefits"
-      ]
+      ],
+      "organization_note": "No named employer in this fictional profile."
     },
     {
       "title": "Software & Data Engineering Intern",
-      "organization": "Kitewater Instrumentation",
       "year": 2025,
       "evidence_ids": [
         "signal-ledger"
-      ]
+      ],
+      "organization_note": "No named employer in this fictional profile."
     }
   ],
   "evidence": [

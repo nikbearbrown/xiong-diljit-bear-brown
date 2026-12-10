@@ -6,7 +6,6 @@
 **Work:** Set up a comparison, examine error distributions and uncertainty, and communicate which groups see different outcomes.  
 **Evidence to show:** A reproducible analysis with denominator, baseline and limitations.  
 **Xiong’s fit and gap:** [Who Benefits?](../portfolio/who-benefits.md) shows descriptive analysis, not causal validation.  
-**Example:** [Aster Vale posting](../jobs/demo-av-103.md).
 
 ## Entry relationships
 
@@ -20,4 +19,7 @@
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/evaluation-data-analyst.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** [Aster Vale Research Lab](../organizations/aster-vale-research-lab.md) · [DEMO-AV-103 · Evaluation Data Analyst, Agentic Search](../jobs/demo-av-103.md) · [Experimental Evaluation](../courses/experimental-evaluation.md).
+
+## Real postings in the test run
+
+- [Glean: AI Data Analyst](../jobs/greenhouse-4739203005.md)

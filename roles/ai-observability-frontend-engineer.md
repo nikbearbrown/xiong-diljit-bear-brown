@@ -16,4 +16,7 @@ Build usable visual tools for inspecting traces, runs and evaluation results.
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/ai-observability-frontend-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** No fictional organization linked · No fictional posting linked · No fictional course linked.
+
+## Real postings in the test run
+
+- [LangChain: Frontend Engineer, AI Observability & Evals Platform](../jobs/ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c.md)

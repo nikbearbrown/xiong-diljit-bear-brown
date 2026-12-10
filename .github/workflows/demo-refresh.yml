@@ -1,4 +1,4 @@
-name: Daily fictional refresh
+name: Daily real board check for fictional Xiong
 
 on:
   workflow_dispatch:
@@ -9,8 +9,8 @@ on:
     paths:
       - 'scripts/**'
       - 'tests/**'
-      - 'fixtures/**'
-      - 'applications/history.example.json'
+      - 'jobs/official-watchlist.json'
+      - 'resume/resume.json'
       - '.github/workflows/demo-refresh.yml'
 
 permissions:
@@ -26,13 +26,13 @@ jobs:
           persist-credentials: false
       - name: Check the demo
         run: python3 -m unittest discover -s tests -v
-      - name: Generate the synthetic digest
+      - name: Generate a read-only match digest
         run: |
-          python3 scripts/refresh.py --output out
-          cat out/daily-digest.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Save the synthetic report
+          python3 scripts/check_live.py --output out
+          cat out/live-digest.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the official-board check
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: fictional-tracker-report
+          name: xiong-real-board-check
           path: out/
           retention-days: 7

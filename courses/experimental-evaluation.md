@@ -1,9 +1,5 @@
-# Experimental Evaluation
+# CSYE 7380 · Theory and Practical Applications of AI Generative Modeling
 
-> Fictional demonstration. All records on this page are synthetic.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-Practice writing falsifiable checks, building a labeled test set, and investigating disagreements. Assessment: run a held-out set against a baseline and justify one label. Maps to the [evaluation role](../roles/ai-evaluations-engineer.md). This is a fictional course.
-
-## Entry relationships
-
-**Type:** fictional course. **Practiced or assessed:** [Python Evaluation](../skills/python-evaluation.md), [Statistical Analysis](../skills/statistical-analysis.md). A course outcome is not proof that a person earned a credential or meets a job requirement.
+Related generative-model coursework. It is not an employer credential and the catalog does not establish a particular evaluation assignment. [Official program or catalog](https://catalog.northeastern.edu/course-descriptions/csye/csye.pdf#page=4).

@@ -1,6 +1,6 @@
 # Research Software Engineer
 
-> Xiong, Aster Vale, the example posting and the course below are fictional. The occupation baseline and the organizations in the career context section are real public references; they are not records in the fictional job feed.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
 ## Dictionary entry
 
@@ -41,7 +41,6 @@ These are organization discovery leads, not verified vacancies, sponsorship evid
 
 ## In Xiong’s fictional tracker
 
-[Software Developers occupation](../occupations/software-developers.md) · [Aster Vale example job](../jobs/demo-av-101.md) · [Reproducible Data Systems example course](../courses/reproducible-data-systems.md).
 
 ## Entry relationships
 
@@ -55,4 +54,7 @@ These are organization discovery leads, not verified vacancies, sponsorship evid
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/research-software-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 
-**Fictional examples:** [Aster Vale Research Lab](../organizations/aster-vale-research-lab.md) · [DEMO-AV-101 · Research Software Engineer](../jobs/demo-av-101.md) · [Reproducible Data Systems](../courses/reproducible-data-systems.md).
+
+## Real postings in the test run
+
+No direct requisition in this snapshot. See the sourced public organization and career context above or the Jobs Map profile.

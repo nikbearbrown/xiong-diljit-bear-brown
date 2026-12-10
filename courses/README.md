@@ -1,6 +1,6 @@
-# Courses
+# Public course references
 
-> Fictional demonstration. All records on this page are synthetic.
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-- [Reproducible Data Systems](reproducible-data-systems.md)
-- [Experimental Evaluation](experimental-evaluation.md)
+- [INFO 7390](reproducible-data-systems.md)
+- [CSYE 7380](experimental-evaluation.md)

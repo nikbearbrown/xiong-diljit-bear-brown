@@ -1,32 +1,18 @@
-# Xiong Diljit Bear Brown · Job Search Demo
+# Xiong Diljit Bear Brown · Fictional résumé, real employers
 
-[Browse the complete entry map](dictionary/README.md) · [Reuse this tracker template](dictionary/reuse-template.md)
+> The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-> Fictional demonstration. All records on this page are synthetic.
+Xiong is an invented early-career applied AI engineer. This public test compares a fictional résumé and portfolio with real employer postings without sending either to the employer or applying.
 
-Xiong Diljit Bear Brown is a made-up job seeker. This is a public example of an **AI Jobs tracker**, not a real résumé, a live board, or anyone’s application history.
+- [Read the match report](examples/live-digest.md) · [Machine-readable report](examples/live-report.json)
+- [Real job pages](jobs/README.md) · [Real organizations](organizations/README.md) · [Career and dictionary entries](dictionary/README.md)
+- [Fictional résumé](resume/README.md) · [Portfolio](portfolio/README.md) · [Private tracker reuse guide](dictionary/reuse-template.md)
 
-Xiong wants to become an applied AI engineer who can explain how AI works, design interfaces for inspecting it, and measure how it changes people’s work. Model evaluation is the first-choice path. The tracker separates the kinds of work Xiong wants, the organizations that offer it, individual job postings, and what happened after applying.
+The [scheduled read-only check](https://github.com/nikbearbrown/xiong-diljit-bear-brown/actions/workflows/demo-refresh.yml) rechecks the selected official board listings and produces a dated artifact. It does not scrape logins, contact employers, send notifications, or automatically add employers or infer closure from absence.
 
-| Start here | What you can inspect |
-| --- | --- |
-| [Fictional résumé](resume/README.md) · [Portfolio](portfolio/README.md) | Background, project evidence, and what Xiong still needs to demonstrate |
-| [Organizations](organizations/README.md) | Who does the work, and where they recruit |
-| [Occupations](occupations/README.md) · [Roles](roles/README.md) | A broad career versus a specific kind of work |
-| [Job postings](jobs/README.md) | Individual requisitions, evidence and next steps |
-| [PhD paths](phd/README.md) | Graduate study, separate from paid employment |
-| [Courses](courses/README.md) · [Gap analysis](gap-analysis/README.md) | What Xiong can already show and what to practice next |
-| [Applications](applications/README.md) | An interview after silence, a rejection, and a saved job with no application |
-
-## Watch it run
-
-The [Daily fictional refresh](https://github.com/nikbearbrown/xiong-diljit-bear-brown/actions/workflows/demo-refresh.yml) replays an invented feed once a day and on demand. Open a run summary to see simulated new listings, explicit closures, unverified listings, and application stages. Run artifacts include a readable digest and JSON report. No tokens, live job boards, application submissions, or outbound notifications are needed.
-
-Try the same thing locally:
-
-```sh
+\`\`\`sh
 python3 -m unittest discover -s tests -v
-python3 scripts/refresh.py --scenario-day 2 --output out
-```
+python3 scripts/check_live.py --output out
+\`\`\`
 
-Read the [generated example](examples/daily-digest.md), [scenario inputs](fixtures/scenario.json), or [fictional application events](applications/history.example.json). For a real search, use the [AI Jobs skill](https://github.com/nikbearbrown/ai-jobs/blob/main/skills/personal-job-search/SKILL.md) and its [private tracker template](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/private-tracker-template.md). Keep real résumés, outcomes and authorization details out of public repos.
+The [retired synthetic board demonstration](https://github.com/nikbearbrown/xiong-diljit-bear-brown/tree/8f600317f085158409ef8093e8a48a61724729e2) is available in Git history for reference only. Synthetic input files remaining on main are isolated under tests for unit testing and are not used by the live run.

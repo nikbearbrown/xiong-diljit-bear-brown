@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class DemoTest(unittest.TestCase):
     def setUp(self):
-        self.scenario = load("fixtures/scenario.json")
-        self.history = load("applications/history.example.json")
+        self.scenario = load("tests/fixtures/scenario.json")
+        self.history = load("tests/fixtures/history.example.json")
 
     def test_new_posting_is_distinct_from_an_application(self):
         result = replay(self.scenario, self.history, 1)
