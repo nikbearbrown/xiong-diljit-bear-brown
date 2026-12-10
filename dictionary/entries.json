@@ -184,10 +184,15 @@
     {
       "id": "bs-computing",
       "kind": "degree",
-      "label": "B.S. Computing",
+      "label": "Bachelor’s in Computer Science",
       "path": "credentials/bs-computing.md",
       "fictional": true,
-      "relations": []
+      "relations": [
+        {
+          "type": "fictional_study_at",
+          "target": "university-of-sao-paulo"
+        }
+      ]
     },
     {
       "id": "ms-software-engineering-systems",
@@ -787,6 +792,14 @@
           "target": "northeastern"
         }
       ]
+    },
+    {
+      "id": "university-of-sao-paulo",
+      "kind": "organization",
+      "label": "University of São Paulo (USP)",
+      "path": "organizations/university-of-sao-paulo.md",
+      "fictional": false,
+      "relations": []
     }
   ]
 }

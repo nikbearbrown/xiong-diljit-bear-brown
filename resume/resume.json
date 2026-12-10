@@ -16,10 +16,15 @@
       "record_is_fictional": true
     },
     {
-      "degree": "B.S. Computing",
+      "degree": "Bachelor's in Computer Science",
       "status": "completed",
       "year": 2024,
-      "institution_note": "No named school in this fictional profile."
+      "degree_original": "Bacharelado em Ciência da Computação",
+      "institution": "University of São Paulo (USP)",
+      "school": "Institute of Mathematics and Statistics (IME)",
+      "campus": "São Paulo, Brazil",
+      "program_source_url": "https://bcc.ime.usp.br/",
+      "record_is_fictional": true
     }
   ],
   "experience": [

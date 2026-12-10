@@ -30,7 +30,7 @@
 
 ## Degree
 
-- [B.S. Computing](../credentials/bs-computing.md)
+- [Bachelor’s in Computer Science](../credentials/bs-computing.md)
 - [M.S. in Software Engineering Systems](../credentials/ms-software-engineering-systems.md)
 
 ## Credential
@@ -70,6 +70,8 @@
 - [Signal Ledger · Data-quality dashboard](../portfolio/signal-ledger.md)
 
 ## Organization
+
+- [University of São Paulo (USP)](../organizations/university-of-sao-paulo.md)
 
 - [Glean](../organizations/glean.md)
 - [Anthropic](../organizations/anthropic.md)

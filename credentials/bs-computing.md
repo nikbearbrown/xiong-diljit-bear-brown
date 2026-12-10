@@ -1,7 +1,9 @@
-# B.S. Computing
+# Bachelor’s in Computer Science
 
-> This example belongs to a fictional tracker. It is not evidence about a real applicant, vacancy, or application.
+> The program and university are real. Xiong’s enrollment and graduation are fictional.
 
-**Type:** degree. **Fictional institution:** not specified in this profile. Completed in 2024 in the fictional résumé.
+**Official title:** Bacharelado em Ciência da Computação. **Institution:** [University of São Paulo (USP)](../organizations/university-of-sao-paulo.md), Institute of Mathematics and Statistics (IME), São Paulo, Brazil.
 
-**Evidence:** [Fictional résumé](../resume/resume.json). This is not a real degree record or verification of the full range of skills.
+**Status in the example:** Completed in 2024. This is not a real award or an equivalency evaluation.
+
+[Official program](https://bcc.ime.usp.br/) · [Fictional résumé](../resume/README.md).

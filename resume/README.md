@@ -10,7 +10,7 @@ I want to build AI that people can inspect, then measure what changes when they 
 ## Education
 
 - **M.S. in Software Engineering Systems**, [Northeastern University, SEIS (Boston)](https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/), expected 2027 in this fictional résumé. Portfolio focus: AI evaluation, human–AI interfaces, and statistical analysis.
-- **B.S. in Computing**, fictional history; institution not specified, 2024. Focus: algorithms, probability, databases, and web applications.
+- **Bachelor’s in Computer Science** (Bacharelado em Ciência da Computação), [University of São Paulo (USP), IME](https://bcc.ime.usp.br/), São Paulo, Brazil. Completed in 2024 in this fictional résumé.
 
 ## Experience
 

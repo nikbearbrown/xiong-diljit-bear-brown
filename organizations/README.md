@@ -10,3 +10,5 @@
 - [Harvard University Research Computing and Data Services](harvard.md)
 - [Kitware](kitware.md)
 - [Northeastern University](northeastern.md)
+
+- [University of São Paulo (USP)](university-of-sao-paulo.md) · education reference.
