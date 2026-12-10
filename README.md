@@ -6,7 +6,7 @@ Xiong is an invented early-career applied AI engineer. This public test compares
 
 - [Read the match report](examples/live-digest.md) · [Machine-readable report](examples/live-report.json)
 - [Real job pages](jobs/README.md) · [Real organizations](organizations/README.md) · [Career and dictionary entries](dictionary/README.md)
-- [Fictional résumé](resume/README.md) · [Portfolio](portfolio/README.md) · [Private tracker reuse guide](dictionary/reuse-template.md)
+- [Fictional résumé](resume/README.md) · [Portfolio](portfolio/README.md) · [Search goals](search/README.md) · [Gap analysis](gap-analysis/README.md) · [Private tracker reuse guide](dictionary/reuse-template.md)
 
 The [scheduled read-only check](https://github.com/nikbearbrown/xiong-diljit-bear-brown/actions/workflows/demo-refresh.yml) rechecks the selected official board listings and produces a dated artifact. It does not scrape logins, contact employers, send notifications, or automatically add employers or infer closure from absence.
 

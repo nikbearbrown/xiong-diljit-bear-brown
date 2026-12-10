@@ -1,7 +1,7 @@
 {
   "fictional_applicant": true,
   "real_employer_feeds": true,
-  "observed_at_utc": "2026-12-10T03:26:46+00:00",
+  "observed_at_utc": "2026-12-10T03:40:42+00:00",
   "checked_postings": 6,
   "checked_boards": 4,
   "results": [
@@ -26,14 +26,16 @@
         "U.S.-first search: Bangalore is out of scope",
         "No independently reviewed labeling sample"
       ],
-      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "observed_at_utc": "2026-12-10T03:40:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739203005",
       "provider_revision": "2026-10-20T12:21:38-04:00",
+      "target_priority": "adjacent",
       "portfolio_signals": {
         "model-error-analysis": [
-          "portfolio/tracelens.md"
+          "portfolio/tracelens.md",
+          "portfolio/madison-claim-review.md"
         ],
         "statistical-analysis": [
           "portfolio/who-benefits.md"
@@ -63,20 +65,23 @@
         "No evidence of five years or production eval infrastructure",
         "Prototype trace work is not production scale"
       ],
-      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "observed_at_utc": "2026-12-10T03:40:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746908005",
       "provider_revision": "2026-10-22T20:15:03-04:00",
+      "target_priority": "primary",
       "portfolio_signals": {
         "python-evaluation": [
           "portfolio/tracelens.md"
         ],
         "observability": [
-          "portfolio/signal-ledger.md"
+          "portfolio/signal-ledger.md",
+          "portfolio/mycroft-reconciliation.md"
         ],
         "model-error-analysis": [
-          "portfolio/tracelens.md"
+          "portfolio/tracelens.md",
+          "portfolio/madison-claim-review.md"
         ]
       },
       "unshown_tags": [],
@@ -103,11 +108,12 @@
         "No evidence of five years or shipped production ML",
         "No documented model post-training experiment"
       ],
-      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "observed_at_utc": "2026-12-10T03:40:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746915005",
       "provider_revision": "2026-10-22T20:15:24-04:00",
+      "target_priority": "primary",
       "portfolio_signals": {
         "python-evaluation": [
           "portfolio/tracelens.md"
@@ -116,7 +122,8 @@
           "portfolio/who-benefits.md"
         ],
         "observability": [
-          "portfolio/signal-ledger.md"
+          "portfolio/signal-ledger.md",
+          "portfolio/mycroft-reconciliation.md"
         ]
       },
       "unshown_tags": [],
@@ -143,11 +150,12 @@
         "No evidence of evaluating trained models at production scale",
         "No independent evidence of experience level"
       ],
-      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "observed_at_utc": "2026-12-10T03:40:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
       "provider_revision": "2026-12-01T13:29:50-05:00",
+      "target_priority": "primary",
       "portfolio_signals": {
         "python-evaluation": [
           "portfolio/tracelens.md"
@@ -156,7 +164,8 @@
           "portfolio/who-benefits.md"
         ],
         "model-error-analysis": [
-          "portfolio/tracelens.md"
+          "portfolio/tracelens.md",
+          "portfolio/madison-claim-review.md"
         ]
       },
       "unshown_tags": [],
@@ -183,17 +192,20 @@
         "Confirm PhD timeline and on-site availability",
         "Prepare a research sample another person has reproduced"
       ],
-      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "observed_at_utc": "2026-12-10T03:40:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/thealleninstitute/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878",
       "provider_revision": "2026-10-16T17:31:39-04:00",
+      "target_priority": "related_path",
       "portfolio_signals": {
         "python-evaluation": [
           "portfolio/tracelens.md"
         ],
         "reproducible-testing": [
-          "portfolio/signal-ledger.md"
+          "portfolio/signal-ledger.md",
+          "portfolio/mycroft-reconciliation.md",
+          "portfolio/madison-claim-review.md"
         ],
         "statistical-analysis": [
           "portfolio/who-benefits.md"
@@ -223,17 +235,19 @@
         "No independently observed usability test",
         "Verify production frontend scope, level and location with the employer"
       ],
-      "observed_at_utc": "2026-12-10T03:26:46+00:00",
+      "observed_at_utc": "2026-12-10T03:40:42+00:00",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/langchain",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
       "provider_revision": "2026-08-12T01:29:10.739+00:00",
+      "target_priority": "adjacent",
       "portfolio_signals": {
         "human-ai-interface": [
           "portfolio/tracelens.md"
         ],
         "observability": [
-          "portfolio/signal-ledger.md"
+          "portfolio/signal-ledger.md",
+          "portfolio/mycroft-reconciliation.md"
         ],
         "data-visualization": [
           "portfolio/who-benefits.md",

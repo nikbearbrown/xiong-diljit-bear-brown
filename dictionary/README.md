@@ -94,3 +94,9 @@
 ## Program
 
 - [Northeastern University · Computer Science PhD](../phd/northeastern-computer-science.md)
+
+## Fictional internship work samples
+
+- [Mycroft reconciliation queue](../portfolio/mycroft-reconciliation.md)
+- [Madison claim review ledger](../portfolio/madison-claim-review.md)
+- [Humanitarians AI](../organizations/humanitarians-ai.md) · real organization, fictional internship.

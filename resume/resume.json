@@ -2,8 +2,6 @@
   "schema_version": 1,
   "fictional": true,
   "display_name": "Xiong Diljit Bear Brown",
-  "headline": "Early-career applied AI engineer",
-  "research_question": "How can people inspect AI decisions, and how does AI change outcomes and workloads?",
   "education": [
     {
       "degree": "M.S. in Software Engineering Systems",
@@ -29,21 +27,15 @@
   ],
   "experience": [
     {
-      "title": "Applied AI Engineering Co-op",
+      "title": "AI Engineering Intern",
+      "organization": "Humanitarians AI",
+      "organization_source_url": "https://www.humanitarians.ai/",
       "year": 2026,
+      "record_is_fictional": true,
       "evidence_ids": [
-        "tracelens",
-        "who-benefits"
-      ],
-      "organization_note": "No named employer in this fictional profile."
-    },
-    {
-      "title": "Software & Data Engineering Intern",
-      "year": 2025,
-      "evidence_ids": [
-        "signal-ledger"
-      ],
-      "organization_note": "No named employer in this fictional profile."
+        "mycroft-reconciliation",
+        "madison-claim-review"
+      ]
     }
   ],
   "evidence": [
@@ -82,38 +74,29 @@
         "observability",
         "data-visualization"
       ]
-    }
-  ],
-  "role_targets": [
-    {
-      "title": "AI Evals Engineer",
-      "role_id": "ai-evaluations-engineer",
-      "priority": "primary"
     },
     {
-      "title": "AI Engineer, Model Quality and Performance",
-      "role_id": "ai-evaluations-engineer",
-      "priority": "primary"
+      "id": "mycroft-reconciliation",
+      "kind": "fictional_portfolio",
+      "title": "Mycroft-inspired reconciliation review queue",
+      "path": "portfolio/mycroft-reconciliation.md",
+      "skills": [
+        "data-validation",
+        "reproducible-testing",
+        "observability",
+        "evidence-provenance"
+      ]
     },
     {
-      "title": "Software Engineer, AI Native UX",
-      "role_id": "human-ai-interface-engineer",
-      "priority": "adjacent"
-    },
-    {
-      "title": "Frontend Engineer, AI Observability & Evals Platform",
-      "role_id": "human-ai-interface-engineer",
-      "priority": "adjacent"
-    },
-    {
-      "title": "Evaluation Data Analyst, Agentic Search",
-      "role_id": "ai-evaluation-data-analyst",
-      "priority": "adjacent"
-    },
-    {
-      "title": "Responsible AI Specialist",
-      "role_id": "responsible-ai-specialist",
-      "priority": "explore"
+      "id": "madison-claim-review",
+      "kind": "fictional_portfolio",
+      "title": "Madison-inspired claim review ledger",
+      "path": "portfolio/madison-claim-review.md",
+      "skills": [
+        "model-error-analysis",
+        "evidence-provenance",
+        "reproducible-testing"
+      ]
     }
   ]
 }

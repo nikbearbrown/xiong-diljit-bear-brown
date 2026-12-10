@@ -1,19 +1,15 @@
-# Gap analysis
+# Gap analysis: fictional history vs. real role evidence
 
-> Fictional demonstration. All records on this page are synthetic.
+This is a dated comparison, not part of the CV. It uses [the fictional history](../resume/resume.json), [search goals](../search/profile.yml), and [official posting evidence](../jobs/README.md). Following the [Reallocation Engine gap example](https://github.com/nikbearbrown/the-reallocation-engine/blob/main/search/examples/aarav-patel/gaps.md), each row connects a stated demand to an existing record, a missing piece, and a concrete output someone can verify. One posting is evidence for that posting, not the entire occupation.
 
-**Target:** [AI Evaluations Engineer](../roles/ai-evaluations-engineer.md)  
-**Evidence Xiong has:** A fictional Python validation project with repeatable fixtures. See [fictional evidence record](profile.example.json).  
-**Gap:** No portfolio example comparing a model against a baseline on independently reviewed cases.  
-**Next:** Work through [Experimental Evaluation](../courses/experimental-evaluation.md); publish the evaluation rubric, held-out result and one disagreement. Mark the gap addressed only when another person can rerun and inspect it.
+| Gap | Evidence the target asks for it | Fictional evidence already present | Output and closing check |
+| --- | --- | --- | --- |
+| Independent model evaluation | [Anthropic post-training evaluations](../jobs/greenhouse-5198255008.md): model evaluation and regression investigation at scale. | [TraceLens](../portfolio/tracelens.md) is a prototype; [Madison claim ledger](../portfolio/madison-claim-review.md) checks structured claim metadata, not arbitrary model output. | Publish a frozen held-out set, baseline, labels from two independent reviewers, and one resolved disagreement. Another person can reproduce the table from the fixtures. This does not close the production-scale gap. |
+| Production evaluation infrastructure | [Glean Data and Evals](../jobs/greenhouse-4746908005.md): production experimentation infrastructure and 5+ years of engineering. | [Mycroft triage queue](../portfolio/mycroft-reconciliation.md) shows deterministic checks and traceable exceptions, not production usage or years of experience. | Produce a repeatable multi-run trace/replay demo with error logs and performance tests; keep the stated experience threshold open, regardless of the demo. |
+| Frontend review usability | [LangChain observability frontend](../jobs/ashby-f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c.md): frontend for inspecting and debugging AI runs. | [TraceLens](../portfolio/tracelens.md) supplies an inspectable interface concept and review flow. | Give an uncoached reviewer a trace with missing evidence. Record whether they find the source, notice the gap and choose an appropriate next step. |
+| Research fit and reproducibility | [Ai2 predoctoral pathway](../jobs/greenhouse-8054878.md): relevant prior study and PhD intent. | Fictional completed bachelor’s and a [reproducible work sample](../portfolio/mycroft-reconciliation.md); the latter is not language-model research. | Reproduce one open-model evaluation and write a short methods note. Separately confirm location, PhD timing and eligibility; these are not inferred from the CV. |
 
-## What to build next
+## Closed gaps
 
-| Target | Existing fictional evidence | Next evidence to produce |
-| --- | --- | --- |
-| [AI Evals Engineer](../roles/ai-evaluations-engineer.md) | [TraceLens](../portfolio/tracelens.md) eval and review design | Two independent reviewers label a held-out set; document disagreements. |
-| [Human-AI Interface Engineer](../roles/human-ai-interface-engineer.md) | Evidence and escalation screens | An uncoached usability check, including a reviewer who chooses not to trust an answer. |
-| [AI Evaluation Data Analyst](../roles/ai-evaluation-data-analyst.md) | [Who Benefits?](../portfolio/who-benefits.md) descriptive analysis | Report uncertainty and test whether a result survives a change in cohort composition. |
-| [Responsible AI Specialist](../roles/responsible-ai-specialist.md) | Group error breakdown and a manual escalation path | A risk register tied to a release decision, with a named decision owner in the fictional case. |
+None yet. Move a row here only after checking the new artifact and recording genuinely completed work in the CV. A plan is not proof.
 
-[Canonical fictional résumé JSON](../resume/resume.json).

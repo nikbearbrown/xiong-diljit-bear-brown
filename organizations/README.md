@@ -12,3 +12,5 @@
 - [Northeastern University](northeastern.md)
 
 - [University of São Paulo (USP)](university-of-sao-paulo.md) · education reference.
+
+- [Humanitarians AI](humanitarians-ai.md) · real project host used as the setting of a fictional internship.

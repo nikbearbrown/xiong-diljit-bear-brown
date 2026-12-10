@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "subledger": {
+    "period": "2026-10",
+    "source": "fixture-ar",
+    "control_cents": 60000,
+    "items": [
+      {
+        "id": "I-01",
+        "cents": 30000
+      },
+      {
+        "id": "I-02",
+        "cents": 20000
+      },
+      {
+        "id": "I-03",
+        "cents": 10000
+      }
+    ]
+  },
+  "ledger": {
+    "period": "2026-10",
+    "source": "fixture-gl",
+    "control_cents": 48000,
+    "items": [
+      {
+        "id": "I-01",
+        "cents": 30000
+      },
+      {
+        "id": "I-02",
+        "cents": 18000
+      }
+    ]
+  }
+}

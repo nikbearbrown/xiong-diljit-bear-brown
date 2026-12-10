@@ -2,10 +2,8 @@
 
 > Fictional demonstration. This is not a real credential, project, employer, or applicant record.
 
-**Early-career applied AI engineer | Model evaluation, human–AI interfaces, and statistical analysis**  
-[Résumé JSON](resume.json) · [Portfolio](../portfolio/README.md) · [Target roles](../roles/README.md) · [Skill gaps](../gap-analysis/README.md)
+[Résumé JSON](resume.json) · [Portfolio](../portfolio/README.md) · [Search goals, separate from the CV](../search/profile.yml) · [Skill gaps](../gap-analysis/README.md)
 
-I want to build AI that people can inspect, then measure what changes when they use it. My first choice is evaluation engineering: it combines software, statistics, and a clear responsibility to show when a system fails.
 
 ## Education
 
@@ -14,13 +12,12 @@ I want to build AI that people can inspect, then measure what changes when they 
 
 ## Experience
 
-**Applied AI Engineering Co-op · fictional history; employer not specified, 2026**
-- Built a Python evaluation harness for a document assistant. Kept a simple baseline, checked whether answers were supported by the cited source, and logged failures separately from successful runs.
-- Designed a React review screen that shows evidence, uncertainty, and whether an answer needs human review. Kept the review decision in human hands.
+**AI Engineering Intern · Humanitarians AI (fictional internship), 2026**
 
-**Software & Data Engineering Intern · fictional history; employer not specified, 2025**
-- Built tests for a sensor-data pipeline that rejected records with missing units and quarantined duplicates.
-- Made a dashboard that distinguished missing readings from zero readings. Documented what could be reproduced from the fixture and what needed a source check.
+- Built a [Mycroft-inspired reconciliation queue](../portfolio/mycroft-reconciliation.md) that checks source consistency and links two seeded discrepancies to their input rows.
+- Built a [Madison-inspired claim review ledger](../portfolio/madison-claim-review.md) that flags unsupported, overstated, and numerically incorrect claims before owner sign-off.
+
+Humanitarians AI and the upstream projects are real. Xiong’s internship and contributions are fictional. The example implementations use synthetic fixtures and are not upstream contributions.
 
 ## Selected work
 

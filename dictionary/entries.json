@@ -800,6 +800,68 @@
       "path": "organizations/university-of-sao-paulo.md",
       "fictional": false,
       "relations": []
+    },
+    {
+      "id": "humanitarians-ai",
+      "kind": "organization",
+      "label": "Humanitarians AI",
+      "path": "organizations/humanitarians-ai.md",
+      "fictional": false,
+      "relations": []
+    },
+    {
+      "id": "mycroft-reconciliation",
+      "kind": "portfolio-evidence",
+      "label": "Mycroft-inspired reconciliation review queue",
+      "path": "portfolio/mycroft-reconciliation.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrates",
+          "target": "data-validation"
+        },
+        {
+          "type": "illustrates",
+          "target": "reproducible-testing"
+        },
+        {
+          "type": "illustrates",
+          "target": "observability"
+        },
+        {
+          "type": "illustrates",
+          "target": "evidence-provenance"
+        },
+        {
+          "type": "fictional_internship_setting",
+          "target": "humanitarians-ai"
+        }
+      ]
+    },
+    {
+      "id": "madison-claim-review",
+      "kind": "portfolio-evidence",
+      "label": "Madison-inspired claim review ledger",
+      "path": "portfolio/madison-claim-review.md",
+      "fictional": true,
+      "relations": [
+        {
+          "type": "illustrates",
+          "target": "model-error-analysis"
+        },
+        {
+          "type": "illustrates",
+          "target": "evidence-provenance"
+        },
+        {
+          "type": "illustrates",
+          "target": "reproducible-testing"
+        },
+        {
+          "type": "fictional_internship_setting",
+          "target": "humanitarians-ai"
+        }
+      ]
     }
   ]
 }

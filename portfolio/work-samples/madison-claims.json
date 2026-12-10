@@ -1,0 +1,46 @@
+{
+  "synthetic": true,
+  "claims": [
+    {
+      "id": "claim-1",
+      "text": "The synthetic pilot logged 12 completed walk-throughs.",
+      "scope": "synthetic-pilot",
+      "measure": "walkthrough_completions",
+      "value": 12,
+      "source": "record-1"
+    },
+    {
+      "id": "claim-2",
+      "text": "All users completed the task.",
+      "scope": "all-users",
+      "measure": "walkthrough_completions",
+      "value": 12,
+      "source": "record-1"
+    },
+    {
+      "id": "claim-3",
+      "text": "The site improved conversion by 25%.",
+      "scope": "all-users",
+      "measure": "conversion_lift_percent",
+      "value": 25,
+      "source": "no-record"
+    },
+    {
+      "id": "claim-4",
+      "text": "The synthetic pilot logged 15 completed walk-throughs.",
+      "scope": "synthetic-pilot",
+      "measure": "walkthrough_completions",
+      "value": 15,
+      "source": "record-1"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "record-1",
+      "scope": "synthetic-pilot",
+      "measure": "walkthrough_completions",
+      "value": 12,
+      "locator": "sample-observation-log/row-01"
+    }
+  ]
+}

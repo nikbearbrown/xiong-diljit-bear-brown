@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "fictional": true,
+  "description": "How can people inspect AI decisions, and how does AI change outcomes and workloads?",
+  "target_roles": [
+    {
+      "title": "AI Evals Engineer",
+      "role_id": "ai-evaluations-engineer",
+      "priority": "primary"
+    },
+    {
+      "title": "AI Engineer, Model Quality and Performance",
+      "role_id": "model-quality-and-performance-engineer",
+      "priority": "primary"
+    },
+    {
+      "title": "Software Engineer, AI Native UX",
+      "role_id": "human-ai-interface-engineer",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Frontend Engineer, AI Observability & Evals Platform",
+      "role_id": "ai-observability-frontend-engineer",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Evaluation Data Analyst, Agentic Search",
+      "role_id": "ai-evaluation-data-analyst",
+      "priority": "adjacent"
+    },
+    {
+      "title": "Responsible AI Specialist",
+      "role_id": "responsible-ai-specialist",
+      "priority": "explore"
+    }
+  ],
+  "geography": {
+    "primary_country": "US",
+    "locations": [
+      "Boston, MA"
+    ],
+    "other_us_locations": "consider",
+    "open_to_remote": true
+  },
+  "notes": "Career goals only; no qualifications, visa or sponsorship claims."
+}

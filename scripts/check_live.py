@@ -26,8 +26,10 @@ def observe(row,board):
         return 'source_unavailable',None,None
     if j['title'].strip()!=row['title']: return 'changed_review_required',u,j.get('updated_at') or j.get('publishedAt')
     return 'listed_at_check',u,j.get('updated_at') or j.get('publishedAt')
-def evaluate(profile, rows, reader=fetch):
+def evaluate(profile, rows, reader=fetch, intent=None):
     if profile.get('fictional') is not True: raise ValueError('Demo accepts only fictional profiles')
+    if any(k in profile for k in ('role_targets','target_roles','research_question')): raise ValueError('Career intent belongs in search/profile.yml')
+    priorities={x['role_id']:x['priority'] for x in (intent or {}).get('target_roles',[])}
     evidence={}
     for e in profile['evidence']:
         for t in e['skills']:evidence.setdefault(t,[]).append(e['path'])
@@ -40,7 +42,7 @@ def evaluate(profile, rows, reader=fetch):
             except (OSError,ValueError):boards[url]=None
         state,job_url,revision=observe(row,boards[url])
         results.append({**row,'observed_at_utc':now,'feed_url':url,'posting_status':state,'official_posting_url':job_url,
-            'provider_revision':revision,'portfolio_signals':{t:evidence[t] for t in row['tags'] if t in evidence},
+            'provider_revision':revision,'target_priority':priorities.get(row['related_role'],'related_path'),'portfolio_signals':{t:evidence[t] for t in row['tags'] if t in evidence},
             'unshown_tags':[t for t in row['tags'] if t not in evidence], 'application_status':'not_applied'})
     return {'fictional_applicant':True,'real_employer_feeds':True,'observed_at_utc':now,'checked_postings':len(rows),'checked_boards':len(boards),'results':results}
 def digest(result):
@@ -55,9 +57,8 @@ def digest(result):
     return '\n'.join(lines)+'\n'
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('--output',type=pathlib.Path,default=ROOT/'out'); args=a.parse_args()
-    result=evaluate(load('resume/resume.json'),load('jobs/official-watchlist.json')['postings'])
+    result=evaluate(load('resume/resume.json'),load('jobs/official-watchlist.json')['postings'],intent=load('search/profile.yml'))
     args.output.mkdir(parents=True,exist_ok=True)
     (args.output/'live-report.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
     (args.output/'live-digest.md').write_text(digest(result))
     print(f"Checked {result['checked_postings']} requisitions on {result['checked_boards']} boards; {sum(x['posting_status']=='listed_at_check' for x in result['results'])} listed")
-

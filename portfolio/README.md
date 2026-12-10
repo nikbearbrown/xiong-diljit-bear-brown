@@ -7,3 +7,10 @@
 - [Signal Ledger](signal-ledger.md): does a chart make missing or broken data visible?
 
 These are example evidence pages for a fictional résumé. Only the small linked data example is supplied; the project descriptions are not claims that a deployed product exists.
+
+## Fictional Humanitarians AI internship
+
+- [Mycroft reconciliation queue](mycroft-reconciliation.md): trace seeded ledger exceptions and stop on invalid inputs.
+- [Madison claim review ledger](madison-claim-review.md): separate claim scope, checked evidence, and owner approval.
+
+These two small prototypes have runnable checks. They do not represent deployed upstream features.

@@ -1,0 +1,60 @@
+{
+  "synthetic": true,
+  "mycroft": {
+    "status": "review_pending",
+    "period": "2026-10",
+    "net_delta_cents": 12000,
+    "exceptions": [
+      {
+        "item": "I-02",
+        "evidence": [
+          "fixture-ar#I-02",
+          "fixture-gl#I-02"
+        ],
+        "state": "amount_mismatch",
+        "delta_cents": 2000,
+        "resolution": "human_review_pending"
+      },
+      {
+        "item": "I-03",
+        "evidence": [
+          "fixture-ar#I-03",
+          null
+        ],
+        "state": "missing_gl",
+        "delta_cents": 10000,
+        "resolution": "human_review_pending"
+      }
+    ]
+  },
+  "madison": [
+    {
+      "claim_id": "claim-1",
+      "state": "supported_on_fixture",
+      "source_id": "record-1",
+      "locator": "sample-observation-log/row-01",
+      "owner_signoff": false
+    },
+    {
+      "claim_id": "claim-2",
+      "state": "narrow_to_evidence",
+      "source_id": "record-1",
+      "locator": "sample-observation-log/row-01",
+      "owner_signoff": false
+    },
+    {
+      "claim_id": "claim-3",
+      "state": "remove_unsupported",
+      "source_id": null,
+      "locator": null,
+      "owner_signoff": false
+    },
+    {
+      "claim_id": "claim-4",
+      "state": "correct_mismatch",
+      "source_id": "record-1",
+      "locator": "sample-observation-log/row-01",
+      "owner_signoff": false
+    }
+  ]
+}
