@@ -31,7 +31,7 @@
 ## Degree
 
 - [B.S. Computing](../credentials/bs-computing.md)
-- [M.S. Computer Science (Applied AI)](../credentials/ms-computer-science-applied-ai.md)
+- [M.S. in Software Engineering Systems](../credentials/ms-software-engineering-systems.md)
 
 ## Credential
 

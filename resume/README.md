@@ -9,7 +9,7 @@ I want to build AI that people can inspect, then measure what changes when they 
 
 ## Education
 
-- **M.S. in Computer Science, applied AI concentration**, fictional history; institution not specified, expected 2027. Focus: machine learning, statistical inference, human–computer interaction, and responsible AI.
+- **M.S. in Software Engineering Systems**, [Northeastern University, SEIS (Boston)](https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/), expected 2027 in this fictional résumé. Portfolio focus: AI evaluation, human–AI interfaces, and statistical analysis.
 - **B.S. in Computing**, fictional history; institution not specified, 2024. Focus: algorithms, probability, databases, and web applications.
 
 ## Experience

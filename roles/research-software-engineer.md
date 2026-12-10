@@ -50,7 +50,7 @@ These are organization discovery leads, not verified vacancies, sponsorship evid
 
 **Practical skills:** [Python Evaluation](../skills/python-evaluation.md), [Data Validation](../skills/data-validation.md), [Reproducible Testing](../skills/reproducible-testing.md).  
 **Foundations:** [Statistics](../knowledge/statistics.md) · [Problem Sensitivity](../abilities/problem-sensitivity.md).  
-**Degrees and certifications:** [Fictional M.S. Applied AI](../credentials/ms-computer-science-applied-ai.md) is relevant training context; it is not a claim of completion or an employer requirement. [PCAP](../credentials/python-pcap.md) is an optional programming credential example, not something Xiong claims.
+**Degrees and certifications:** [Fictional M.S. in Software Engineering Systems](../credentials/ms-software-engineering-systems.md) is relevant training context; it is not a claim of completion or an employer requirement. [PCAP](../credentials/python-pcap.md) is an optional programming credential example, not something Xiong claims.
 
 **Shape of Work and real organizations:** [Read the source-backed Jobs Map entry](https://github.com/nikbearbrown/humanitarians-jobs-mcp/blob/main/profiles/roles/research-software-engineer.md). Use the occupation baseline if available; do not treat it as a role measurement or a vacancy. The linked role may be a related specialty rather than a title synonym.
 

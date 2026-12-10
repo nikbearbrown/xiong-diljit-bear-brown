@@ -190,12 +190,17 @@
       "relations": []
     },
     {
-      "id": "ms-computer-science-applied-ai",
+      "id": "ms-software-engineering-systems",
       "kind": "degree",
-      "label": "M.S. Computer Science (Applied AI)",
-      "path": "credentials/ms-computer-science-applied-ai.md",
+      "label": "M.S. in Software Engineering Systems",
+      "path": "credentials/ms-software-engineering-systems.md",
       "fictional": true,
-      "relations": []
+      "relations": [
+        {
+          "type": "fictional_study_at",
+          "target": "northeastern"
+        }
+      ]
     },
     {
       "id": "python-pcap",

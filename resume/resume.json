@@ -6,10 +6,14 @@
   "research_question": "How can people inspect AI decisions, and how does AI change outcomes and workloads?",
   "education": [
     {
-      "degree": "M.S. Computer Science (Applied AI)",
+      "degree": "M.S. in Software Engineering Systems",
       "status": "expected",
       "year": 2027,
-      "institution_note": "No named school in this fictional profile."
+      "institution": "Northeastern University",
+      "school": "Software Engineering and Information Systems (SEIS)",
+      "campus": "Boston",
+      "program_source_url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/",
+      "record_is_fictional": true
     },
     {
       "degree": "B.S. Computing",
