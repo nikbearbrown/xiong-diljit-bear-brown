@@ -28,7 +28,7 @@ def observe(row,board):
     return 'listed_at_check',u,j.get('updated_at') or j.get('publishedAt')
 def evaluate(profile, rows, reader=fetch, intent=None):
     if profile.get('fictional') is not True: raise ValueError('Demo accepts only fictional profiles')
-    if any(k in profile for k in ('role_targets','target_roles','research_question','research_interests','doctoral_paths','geography')): raise ValueError('Career intent belongs in profile/profile.yml')
+    if any(k in profile for k in ('role_targets','target_roles','research_question','research_interests','doctoral_paths','geography')): raise ValueError('Career intent belongs in profile/profile.json')
     priorities={x['role_id']:x['priority'] for x in (intent or {}).get('target_roles',[])}
     evidence={}
     for e in profile['evidence']:
@@ -57,7 +57,7 @@ def digest(result):
     return '\n'.join(lines)+'\n'
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('--output',type=pathlib.Path,default=ROOT/'out'); args=a.parse_args()
-    result=evaluate(load('resume/resume.json'),load('jobs/official-watchlist.json')['postings'],intent=load('profile/profile.yml'))
+    result=evaluate(load('resume/resume.json'),load('jobs/official-watchlist.json')['postings'],intent=load('profile/profile.json'))
     args.output.mkdir(parents=True,exist_ok=True)
     (args.output/'live-report.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
     (args.output/'live-digest.md').write_text(digest(result))

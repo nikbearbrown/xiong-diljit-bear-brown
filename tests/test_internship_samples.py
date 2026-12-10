@@ -29,7 +29,7 @@ class InternshipSamples(unittest.TestCase):
         import json
         from scripts.internship_samples import ROOT
         resume=json.loads((ROOT/'resume/resume.json').read_text())
-        intent=json.loads((ROOT/'profile/profile.yml').read_text())
+        intent=json.loads((ROOT/'profile/profile.json').read_text())
         self.assertFalse({'role_targets','research_question','target_roles'} & resume.keys())
         self.assertTrue(intent['target_roles'])
         self.assertTrue(resume['experience'][0]['record_is_fictional'])
@@ -61,7 +61,7 @@ class InternshipSamples(unittest.TestCase):
         import json
         from scripts.internship_samples import ROOT
         cv=json.loads((ROOT/'resume/resume.json').read_text())
-        profile=json.loads((ROOT/'profile/profile.yml').read_text())
+        profile=json.loads((ROOT/'profile/profile.json').read_text())
         status=cv['us_work_eligibility']
         self.assertEqual(status['student_visa_class'],'F-1')
         self.assertTrue(status['record_is_fictional'])
