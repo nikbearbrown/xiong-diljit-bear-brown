@@ -1,6 +1,6 @@
 # Gap analysis: fictional history vs. real role evidence
 
-This is a dated comparison, not part of the CV. It uses [the fictional history](../resume/resume.json), [search goals](../profile/profile.json), and [official posting evidence](../jobs/README.md). Following the [Reallocation Engine gap example](https://github.com/nikbearbrown/the-reallocation-engine/blob/main/search/examples/aarav-patel/gaps.md), each row connects a stated demand to an existing record, a missing piece, and a concrete output someone can verify. One posting is evidence for that posting, not the entire occupation.
+This is a dated comparison, not part of the CV. It uses [the fictional history](../cv/resume.json), [search goals](../profile/profile.json), and [official posting evidence](../jobs/README.md). Following the [Reallocation Engine gap example](https://github.com/nikbearbrown/the-reallocation-engine/blob/main/search/examples/aarav-patel/gaps.md), each row connects a stated demand to an existing record, a missing piece, and a concrete output someone can verify. One posting is evidence for that posting, not the entire occupation.
 
 | Gap | Evidence the target asks for it | Fictional evidence already present | Output and closing check |
 | --- | --- | --- | --- |

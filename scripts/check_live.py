@@ -1,64 +1,210 @@
-"""Read public employer feeds; compare locally against the fictional profile."""
-import argparse,datetime,json,pathlib,urllib.request,urllib.parse
-ROOT=pathlib.Path(__file__).resolve().parents[1]
-def load(name):return json.loads((ROOT/name).read_text())
-def boardsource(provider,board):
-    if not board.replace('-','').isalnum(): raise ValueError("Invalid board")
-    if provider=='greenhouse':return f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs'
-    if provider=='ashby':return f'https://api.ashbyhq.com/posting-api/job-board/{board}'
+"""Compare fictional work evidence locally, then recheck public employer feeds."""
+
+import argparse
+from collections import Counter
+import datetime
+import json
+import pathlib
+import re
+import urllib.parse
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+REPO = 'https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/'
+CV_PATH = 'cv/resume.json'
+PROFILE_PATH = 'profile/profile.json'
+STATUS_LABELS = {
+    'listed_at_check': 'Listed at check',
+    'changed_review_required': 'Changed; review required',
+    'not_listed_unverified': 'Not found on readable feed; status unverified',
+    'source_unavailable': 'Source unavailable; status unknown',
+}
+
+
+def load(name):
+    return json.loads((ROOT / name).read_text(encoding='utf-8'))
+
+
+def boardsource(provider, board):
+    if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9-]*', board):
+        raise ValueError('Invalid board')
+    if provider == 'greenhouse':
+        return f'https://boards-api.greenhouse.io/v1/boards/{board}/jobs'
+    if provider == 'ashby':
+        return f'https://api.ashbyhq.com/posting-api/job-board/{board}'
     raise ValueError('Unknown provider')
+
+
 def fetch(url):
-    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'XiongPublicDemo/1.0 (read-only public job feed)'}),timeout=12) as r:
-        body=json.loads(r.read())
-    if not isinstance(body.get('jobs'),list):raise ValueError('Unrecognized provider response')
+    request = urllib.request.Request(url, headers={
+        'User-Agent': 'XiongPublicDemo/1.1 (read-only public job feed)',
+    })
+    with urllib.request.urlopen(request, timeout=12) as response:
+        body = json.loads(response.read())
+    if (not isinstance(body, dict) or not isinstance(body.get('jobs'), list)
+            or not all(isinstance(item, dict) for item in body['jobs'])):
+        raise ValueError('Unrecognized provider response')
     return body['jobs']
-def observe(row,board):
-    if board is None:return 'source_unavailable',None,None
-    hits=[]
-    for j in board:
-        u=j.get('absolute_url') or j.get('jobUrl') or ''
-        key=str(j.get('id','')) if row['provider']=='greenhouse' else urllib.parse.urlparse(u).path.strip('/').split('/')[-1]
-        if key==row['source_id'] and j.get('isListed') is not False:hits.append((u,j))
-    if len(hits)!=1:return 'not_listed_unverified',None,None
-    u,j=hits[0]
-    host=urllib.parse.urlparse(u)
-    if host.scheme!='https' or host.netloc not in ('job-boards.greenhouse.io','boards.greenhouse.io','jobs.ashbyhq.com'):
-        return 'source_unavailable',None,None
-    if j['title'].strip()!=row['title']: return 'changed_review_required',u,j.get('updated_at') or j.get('publishedAt')
-    return 'listed_at_check',u,j.get('updated_at') or j.get('publishedAt')
-def evaluate(profile, rows, reader=fetch, intent=None):
-    if profile.get('fictional') is not True: raise ValueError('Demo accepts only fictional profiles')
-    if any(k in profile for k in ('role_targets','target_roles','research_question','research_interests','doctoral_paths','geography')): raise ValueError('Career intent belongs in profile/profile.json')
-    priorities={x['role_id']:x['priority'] for x in (intent or {}).get('target_roles',[])}
-    evidence={}
-    for e in profile['evidence']:
-        for t in e['skills']:evidence.setdefault(t,[]).append(e['path'])
-    now=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
-    boards={}; results=[]
+
+
+def exact_url(row, url):
+    if not isinstance(url, str):
+        return False
+    parsed = urllib.parse.urlparse(url)
+    if row['provider'] == 'greenhouse':
+        hosts = {'job-boards.greenhouse.io', 'boards.greenhouse.io'}
+        path = f"/{row['board']}/jobs/{row['source_id']}"
+    elif row['provider'] == 'ashby':
+        hosts = {'jobs.ashbyhq.com'}
+        path = f"/{row['board']}/{row['source_id']}"
+    else:
+        return False
+    return parsed.scheme == 'https' and parsed.netloc in hosts and parsed.path.rstrip('/') == path
+
+
+def observe(row, board):
+    if board is None:
+        return 'source_unavailable', None, None
+    hits = []
+    for posting in board:
+        url = posting.get('absolute_url') or posting.get('jobUrl') or ''
+        if row['provider'] == 'greenhouse':
+            ident = str(posting.get('id', ''))
+        elif isinstance(url, str):
+            ident = urllib.parse.urlparse(url).path.rstrip('/').split('/')[-1]
+        else:
+            ident = ''
+        if ident == row['source_id'] and posting.get('isListed') is not False:
+            hits.append((url, posting))
+    if not hits:
+        return 'not_listed_unverified', None, None
+    if len(hits) != 1:
+        return 'source_unavailable', None, None
+    url, posting = hits[0]
+    if not exact_url(row, url) or not isinstance(posting.get('title'), str):
+        return 'source_unavailable', None, None
+    revision = posting.get('updated_at') or posting.get('publishedAt')
+    if posting['title'].strip() != row['title']:
+        return 'changed_review_required', url, revision
+    return 'listed_at_check', url, revision
+
+
+def evaluate(cv, rows, reader=fetch, intent=None, requirements_reviewed_on=None):
+    if cv.get('fictional') is not True or (intent is not None and intent.get('fictional') is not True):
+        raise ValueError('The public demo accepts only fictional CV and profile inputs')
+    if any(k in cv for k in ('role_targets', 'target_roles', 'research_question',
+                             'research_interests', 'doctoral_paths', 'geography')):
+        raise ValueError('Career intent belongs in profile/profile.json')
+    priorities = {x['role_id']: x['priority'] for x in (intent or {}).get('target_roles', [])}
+    evidence = {}
+    for item in cv['evidence']:
+        for skill in item['skills']:
+            evidence.setdefault(skill, []).append(item['path'])
+    now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
+    boards = {}
+    results = []
     for row in rows:
-        url=boardsource(row['provider'],row['board'])
+        if not exact_url(row, row.get('reviewed_posting_url')):
+            raise ValueError(f"Missing exact reviewed posting URL for {row['id']}")
+        url = boardsource(row['provider'], row['board'])
         if url not in boards:
-            try:boards[url]=reader(url)
-            except (OSError,ValueError):boards[url]=None
-        state,job_url,revision=observe(row,boards[url])
-        results.append({**row,'observed_at_utc':now,'feed_url':url,'posting_status':state,'official_posting_url':job_url,
-            'provider_revision':revision,'target_priority':priorities.get(row['related_role'],'related_path'),'portfolio_signals':{t:evidence[t] for t in row['tags'] if t in evidence},
-            'unshown_tags':[t for t in row['tags'] if t not in evidence], 'application_status':'not_applied'})
-    return {'fictional_applicant':True,'real_employer_feeds':True,'observed_at_utc':now,'checked_postings':len(rows),'checked_boards':len(boards),'results':results}
+            try:
+                boards[url] = reader(url)
+            except (OSError, ValueError):
+                boards[url] = None
+        state, job_url, revision = observe(row, boards[url])
+        results.append({
+            **row,
+            'observed_at_utc': now,
+            'feed_url': url,
+            'posting_status': state,
+            'official_posting_url': job_url,
+            'provider_revision': revision,
+            'target_priority': priorities.get(row['related_role'], 'related_path'),
+            'portfolio_signals': {tag: evidence[tag] for tag in row['tags'] if tag in evidence},
+            'unshown_tags': [tag for tag in row['tags'] if tag not in evidence],
+            'application_status': 'not_applied',
+        })
+    counts = Counter(x['posting_status'] for x in results)
+    return {
+        'fictional_applicant': True,
+        'real_employer_feeds': True,
+        'observed_at_utc': now,
+        'requirements_reviewed_on': requirements_reviewed_on,
+        'checked_postings': len(rows),
+        'checked_boards': len(boards),
+        'readable_boards': sum(board is not None for board in boards.values()),
+        'status_counts': {state: counts[state] for state in STATUS_LABELS},
+        'results': results,
+    }
+
+
 def digest(result):
-    lines=['# Fictional résumé × real employers', '', 'Checked '+result['observed_at_utc']+'. No applications were submitted.','', '| Organization | Posting | Location | Board observation | Demo triage |','| --- | --- | --- | --- | --- |']
-    for x in result['results']:
-        title=x['title']; link=x['official_posting_url']; title=f'[{title}]({link})' if link else title
-        location=x['location'].replace('|',' / ')
-        lines.append(f"| {x['organization']} | {title} | {location} | {x['posting_status']} | {x['triage']} |")
-    lines+=['','**Read this correctly:** tags describe fictional portfolio examples, not verified proficiency. A missing listing is unverified, not confirmed closed. Employer requirements are a dated editorial read; the recurring check confirms board presence, not unchanged requirements. No sponsorship or eligibility claims.','', '## Evidence and gaps','']
-    for x in result['results']:
-        lines += [f"### {x['organization']} · {x['title']}",'',x['employer_signal'],'','- Fictional portfolio overlap: '+(', '.join(x['portfolio_signals']) or 'none shown'),'- Gaps to review: '+'; '.join(x['gaps']),f"- [Employer feed]({x['feed_url']}) · requisition {x['source_id']}.",'']
-    return '\n'.join(lines)+'\n'
-if __name__=='__main__':
-    a=argparse.ArgumentParser();a.add_argument('--output',type=pathlib.Path,default=ROOT/'out'); args=a.parse_args()
-    result=evaluate(load('resume/resume.json'),load('jobs/official-watchlist.json')['postings'],intent=load('profile/profile.json'))
-    args.output.mkdir(parents=True,exist_ok=True)
-    (args.output/'live-report.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
-    (args.output/'live-digest.md').write_text(digest(result))
-    print(f"Checked {result['checked_postings']} requisitions on {result['checked_boards']} boards; {sum(x['posting_status']=='listed_at_check' for x in result['results'])} listed")
+    counts = result['status_counts']
+    lines = [
+        '# Fictional résumé × real employers', '',
+        f"Checked {result['observed_at_utc']}. No applications were submitted.", '',
+        f"**Result:** {counts['listed_at_check']} of {result['checked_postings']} known postings "
+        f"listed across {result['readable_boards']} readable public feeds "
+        f"({result['checked_boards']} attempted). "
+        f"Changed: {counts['changed_review_required']}; "
+        f"not found: {counts['not_listed_unverified']}; "
+        f"source unavailable: {counts['source_unavailable']}.", '',
+        '| Organization | Exact employer posting | Location | Board observation | Profile priority / assessment |',
+        '| --- | --- | --- | --- | --- |',
+    ]
+    for row in result['results']:
+        url = row['official_posting_url'] or row['reviewed_posting_url']
+        title = f"[{row['title']}]({url})"
+        if not row['official_posting_url']:
+            title += ' (previously reviewed link)'
+        location = row['location'].replace('|', ' / ')
+        priority = row['target_priority'].replace('_', ' ')
+        lines.append(
+            f"| {row['organization']} | {title} | {location} | "
+            f"{STATUS_LABELS[row['posting_status']]} | {priority} / {row['triage']} |"
+        )
+    reviewed = result['requirements_reviewed_on'] or 'unknown'
+    lines += [
+        '',
+        '**Read this correctly:** A missing listing or unreadable feed does not establish closure. '
+        f"Employer requirements were last reviewed on {reviewed}; this check does not establish "
+        'that the requirements are unchanged. The portfolio is fictional. '
+        'No sponsorship or eligibility claims.', '',
+        f'For a concrete plan, see the [worked gap analysis]({REPO}gap-analysis/README.md).',
+        '', '## Evidence and gaps', '',
+    ]
+    for row in result['results']:
+        signals = ', '.join(
+            f"{tag}: " + ', '.join(f"[sample {i}]({REPO}{path})" for i, path in enumerate(paths, 1))
+            for tag, paths in row['portfolio_signals'].items()
+        )
+        lines += [
+            f"### {row['organization']} · {row['title']}", '',
+            row['employer_signal'], '',
+            '- Fictional portfolio overlap: ' + (signals or 'none shown'),
+            '- Gaps to review: ' + '; '.join(row['gaps']),
+            f"- [Job evidence page]({REPO}jobs/{row['id']}.md) · "
+            f"[Employer feed]({row['feed_url']}) · posting ID {row['source_id']}.", '',
+        ]
+    return '\n'.join(lines) + '\n'
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=pathlib.Path, default=ROOT / 'out')
+    args = parser.parse_args()
+    watchlist = load('jobs/official-watchlist.json')
+    result = evaluate(load(CV_PATH), watchlist['postings'], intent=load(PROFILE_PATH),
+                      requirements_reviewed_on=watchlist['reviewed_on'])
+    args.output.mkdir(parents=True, exist_ok=True)
+    (args.output / 'live-report.json').write_text(
+        json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    (args.output / 'live-digest.md').write_text(digest(result), encoding='utf-8')
+    outcomes = ', '.join(f'{state}={count}' for state, count in result['status_counts'].items())
+    print(f"{result['observed_at_utc']}: Checked {result['checked_postings']} postings on "
+          f"{result['checked_boards']} boards ({result['readable_boards']} readable); {outcomes}")
+
+
+if __name__ == '__main__':
+    main()

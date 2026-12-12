@@ -1,9 +1,17 @@
 {
   "fictional_applicant": true,
   "real_employer_feeds": true,
-  "observed_at_utc": "2026-12-10T03:40:42+00:00",
+  "observed_at_utc": "2026-12-12T19:32:42+00:00",
+  "requirements_reviewed_on": "2026-12-10",
   "checked_postings": 6,
   "checked_boards": 4,
+  "readable_boards": 4,
+  "status_counts": {
+    "listed_at_check": 6,
+    "changed_review_required": 0,
+    "not_listed_unverified": 0,
+    "source_unavailable": 0
+  },
   "results": [
     {
       "id": "greenhouse-4739203005",
@@ -26,11 +34,12 @@
         "U.S.-first search: Bangalore is out of scope",
         "No independently reviewed labeling sample"
       ],
-      "observed_at_utc": "2026-12-10T03:40:42+00:00",
+      "reviewed_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739203005",
+      "observed_at_utc": "2026-12-12T19:32:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739203005",
-      "provider_revision": "2026-10-20T12:21:38-04:00",
+      "provider_revision": "2026-12-12T00:00:33-05:00",
       "target_priority": "adjacent",
       "portfolio_signals": {
         "model-error-analysis": [
@@ -38,7 +47,9 @@
           "portfolio/madison-claim-review.md"
         ],
         "statistical-analysis": [
-          "portfolio/who-benefits.md"
+          "portfolio/who-benefits.md",
+          "portfolio/mycroft-aging-workbench.md",
+          "portfolio/madison-campaign-results.md"
         ]
       },
       "unshown_tags": [],
@@ -65,7 +76,8 @@
         "No evidence of five years or production eval infrastructure",
         "Prototype trace work is not production scale"
       ],
-      "observed_at_utc": "2026-12-10T03:40:42+00:00",
+      "reviewed_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746908005",
+      "observed_at_utc": "2026-12-12T19:32:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746908005",
@@ -108,7 +120,8 @@
         "No evidence of five years or shipped production ML",
         "No documented model post-training experiment"
       ],
-      "observed_at_utc": "2026-12-10T03:40:42+00:00",
+      "reviewed_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746915005",
+      "observed_at_utc": "2026-12-12T19:32:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746915005",
@@ -119,7 +132,9 @@
           "portfolio/tracelens.md"
         ],
         "statistical-analysis": [
-          "portfolio/who-benefits.md"
+          "portfolio/who-benefits.md",
+          "portfolio/mycroft-aging-workbench.md",
+          "portfolio/madison-campaign-results.md"
         ],
         "observability": [
           "portfolio/signal-ledger.md",
@@ -150,18 +165,21 @@
         "No evidence of evaluating trained models at production scale",
         "No independent evidence of experience level"
       ],
-      "observed_at_utc": "2026-12-10T03:40:42+00:00",
+      "reviewed_posting_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+      "observed_at_utc": "2026-12-12T19:32:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
-      "provider_revision": "2026-12-01T13:29:50-05:00",
+      "provider_revision": "2026-12-10T15:06:58-05:00",
       "target_priority": "primary",
       "portfolio_signals": {
         "python-evaluation": [
           "portfolio/tracelens.md"
         ],
         "statistical-analysis": [
-          "portfolio/who-benefits.md"
+          "portfolio/who-benefits.md",
+          "portfolio/mycroft-aging-workbench.md",
+          "portfolio/madison-campaign-results.md"
         ],
         "model-error-analysis": [
           "portfolio/tracelens.md",
@@ -192,7 +210,8 @@
         "Confirm PhD timeline and on-site availability",
         "Prepare a research sample another person has reproduced"
       ],
-      "observed_at_utc": "2026-12-10T03:40:42+00:00",
+      "reviewed_posting_url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878",
+      "observed_at_utc": "2026-12-12T19:32:42+00:00",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/thealleninstitute/jobs",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878",
@@ -205,10 +224,14 @@
         "reproducible-testing": [
           "portfolio/signal-ledger.md",
           "portfolio/mycroft-reconciliation.md",
-          "portfolio/madison-claim-review.md"
+          "portfolio/madison-claim-review.md",
+          "portfolio/mycroft-control-evidence.md",
+          "portfolio/mycroft-aging-workbench.md"
         ],
         "statistical-analysis": [
-          "portfolio/who-benefits.md"
+          "portfolio/who-benefits.md",
+          "portfolio/mycroft-aging-workbench.md",
+          "portfolio/madison-campaign-results.md"
         ]
       },
       "unshown_tags": [],
@@ -235,7 +258,8 @@
         "No independently observed usability test",
         "Verify production frontend scope, level and location with the employer"
       ],
-      "observed_at_utc": "2026-12-10T03:40:42+00:00",
+      "reviewed_posting_url": "https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
+      "observed_at_utc": "2026-12-12T19:32:42+00:00",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/langchain",
       "posting_status": "listed_at_check",
       "official_posting_url": "https://jobs.ashbyhq.com/langchain/f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
@@ -251,7 +275,8 @@
         ],
         "data-visualization": [
           "portfolio/who-benefits.md",
-          "portfolio/signal-ledger.md"
+          "portfolio/signal-ledger.md",
+          "portfolio/madison-campaign-results.md"
         ]
       },
       "unshown_tags": [],

@@ -6,4 +6,4 @@
 
 **Status in the example:** Completed in 2024. This is not a real award or an equivalency evaluation.
 
-[Official program](https://bcc.ime.usp.br/) · [Fictional résumé](../resume/README.md).
+[Official program](https://bcc.ime.usp.br/) · [Fictional résumé](../cv/README.md).

@@ -10,7 +10,7 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - 'jobs/official-watchlist.json'
-      - 'resume/resume.json'
+      - 'cv/resume.json'
       - 'profile/**'
       - 'portfolio/work-samples/**'
       - '.github/workflows/demo-refresh.yml'

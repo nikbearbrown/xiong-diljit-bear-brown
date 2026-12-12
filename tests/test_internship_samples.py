@@ -28,7 +28,7 @@ class InternshipSamples(unittest.TestCase):
     def test_cv_is_history_and_goals_are_separate(self):
         import json
         from scripts.internship_samples import ROOT
-        resume=json.loads((ROOT/'resume/resume.json').read_text())
+        resume=json.loads((ROOT/'cv/resume.json').read_text())
         intent=json.loads((ROOT/'profile/profile.json').read_text())
         self.assertFalse({'role_targets','research_question','target_roles'} & resume.keys())
         self.assertTrue(intent['target_roles'])
@@ -60,7 +60,7 @@ class InternshipSamples(unittest.TestCase):
     def test_profile_and_fictional_work_status_boundary(self):
         import json
         from scripts.internship_samples import ROOT
-        cv=json.loads((ROOT/'resume/resume.json').read_text())
+        cv=json.loads((ROOT/'cv/resume.json').read_text())
         profile=json.loads((ROOT/'profile/profile.json').read_text())
         status=cv['us_work_eligibility']
         self.assertEqual(status['student_visa_class'],'F-1')

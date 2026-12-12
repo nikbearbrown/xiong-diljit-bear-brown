@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "fictional": true,
+  "display_name": "Xiong Diljit Bear Brown",
+  "education": [
+    {
+      "degree": "M.S. in Software Engineering Systems",
+      "status": "expected",
+      "year": 2027,
+      "institution": "Northeastern University",
+      "school": "Software Engineering and Information Systems (SEIS)",
+      "campus": "Boston",
+      "program_source_url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/",
+      "record_is_fictional": true
+    },
+    {
+      "degree": "Bachelor's in Computer Science",
+      "status": "completed",
+      "year": 2024,
+      "degree_original": "Bacharelado em Ciência da Computação",
+      "institution": "University of São Paulo (USP)",
+      "school": "Institute of Mathematics and Statistics (IME)",
+      "campus": "São Paulo, Brazil",
+      "program_source_url": "https://bcc.ime.usp.br/",
+      "record_is_fictional": true
+    }
+  ],
+  "experience": [
+    {
+      "title": "AI Engineering Intern",
+      "organization": "Humanitarians AI",
+      "organization_source_url": "https://www.humanitarians.ai/",
+      "year": 2026,
+      "record_is_fictional": true,
+      "evidence_ids": [
+        "mycroft-reconciliation",
+        "madison-claim-review",
+        "mycroft-control-evidence",
+        "mycroft-aging-workbench",
+        "madison-campaign-results"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tracelens",
+      "kind": "fictional_portfolio",
+      "title": "TraceLens",
+      "path": "portfolio/tracelens.md",
+      "skills": [
+        "python-evaluation",
+        "model-error-analysis",
+        "human-ai-interface",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "who-benefits",
+      "kind": "fictional_portfolio",
+      "title": "Who Benefits?",
+      "path": "portfolio/who-benefits.md",
+      "skills": [
+        "statistical-analysis",
+        "subgroup-error-analysis",
+        "data-visualization",
+        "uncertainty-communication"
+      ]
+    },
+    {
+      "id": "signal-ledger",
+      "kind": "fictional_portfolio",
+      "title": "Signal Ledger",
+      "path": "portfolio/signal-ledger.md",
+      "skills": [
+        "data-validation",
+        "reproducible-testing",
+        "observability",
+        "data-visualization"
+      ]
+    },
+    {
+      "id": "mycroft-reconciliation",
+      "kind": "fictional_portfolio",
+      "title": "Mycroft-inspired reconciliation review queue",
+      "path": "portfolio/mycroft-reconciliation.md",
+      "skills": [
+        "data-validation",
+        "reproducible-testing",
+        "observability",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "madison-claim-review",
+      "kind": "fictional_portfolio",
+      "title": "Madison-inspired claim review ledger",
+      "path": "portfolio/madison-claim-review.md",
+      "skills": [
+        "model-error-analysis",
+        "evidence-provenance",
+        "reproducible-testing"
+      ]
+    },
+    {
+      "id": "mycroft-control-evidence",
+      "kind": "fictional_portfolio",
+      "title": "Mycroft control-evidence readiness checker",
+      "path": "portfolio/mycroft-control-evidence.md",
+      "skills": [
+        "data-validation",
+        "reproducible-testing",
+        "evidence-provenance"
+      ]
+    },
+    {
+      "id": "mycroft-aging-workbench",
+      "kind": "fictional_portfolio",
+      "title": "Mycroft accounts-payable aging workbench",
+      "path": "portfolio/mycroft-aging-workbench.md",
+      "skills": [
+        "data-validation",
+        "statistical-analysis",
+        "reproducible-testing"
+      ]
+    },
+    {
+      "id": "madison-campaign-results",
+      "kind": "fictional_portfolio",
+      "title": "Madison campaign results audit",
+      "path": "portfolio/madison-campaign-results.md",
+      "skills": [
+        "statistical-analysis",
+        "data-visualization",
+        "uncertainty-communication"
+      ]
+    }
+  ],
+  "us_work_eligibility": {
+    "as_of": "2026-12-10",
+    "student_visa_class": "F-1",
+    "immigration_status": "F-1 academic student",
+    "unrestricted_us_work_authorization": false,
+    "current_off_campus_work_authorization": "not_documented",
+    "current_authorization_basis": null,
+    "current_authorization_end_date": null,
+    "future_employer_sponsorship_need": "not_determined",
+    "record_is_fictional": true,
+    "general_rules_source": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment"
+  }
+}
