@@ -8,7 +8,7 @@
 
 **What counts as evidence:** A held-out case set and the reviewer’s decision with a source locator. The model can extract candidate evidence; a human decides whether it supports the claim. Don't treat model agreement as an independent review.
 
-**What’s missing:** A study of whether unfamiliar reviewers make better decisions with the interface, not just whether they can click through it. Relevant roles: [AI Evals Engineer](../roles/ai-evaluations-engineer.md) and [Human-AI Interface Engineer](../roles/human-ai-interface-engineer.md).
+**What’s missing:** A study of whether unfamiliar reviewers make better decisions with the interface, not just whether they can click through it. Relevant roles: [AI Evals Engineer](../occupations/software-developers/roles/ai-evaluations-engineer.md) and [Human-AI Interface Engineer](../occupations/software-developers/roles/human-ai-interface-engineer.md).
 
 ## Entry relationships
 

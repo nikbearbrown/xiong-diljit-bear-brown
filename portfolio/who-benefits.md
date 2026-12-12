@@ -8,7 +8,7 @@
 
 **What’s missing:** An independent label check and a comparison that controls how cases reached the two workflows. The fixture shows a difference in observed errors; it does not prove bias or an effect caused by AI.
 
-**Relevant roles:** [AI Evaluation Data Analyst](../roles/ai-evaluation-data-analyst.md) and [Responsible AI Specialist](../roles/responsible-ai-specialist.md).
+**Relevant roles:** [AI Evaluation Data Analyst](../occupations/data-scientists/roles/ai-evaluation-data-analyst.md) and [Responsible AI Specialist](../occupations/data-scientists/roles/responsible-ai-specialist.md).
 
 ## Entry relationships
 

@@ -39,24 +39,24 @@
 
 ## Occupation
 
-- [Software Developers](../occupations/software-developers.md)
-- [Data Scientists](../occupations/data-scientists.md)
-- [Web and Digital Interface Designers](../occupations/interface-designers.md)
-- [Computer and Information Research Scientists](../occupations/computer-research-scientists.md)
-- [Statisticians](../occupations/statisticians.md)
-- [Data Warehousing Specialists](../occupations/data-warehousing-specialists.md)
+- [Software Developers](../occupations/software-developers/README.md)
+- [Data Scientists](../occupations/data-scientists/README.md)
+- [Web and Digital Interface Designers](../occupations/interface-designers/README.md)
+- [Computer and Information Research Scientists](../occupations/computer-research-scientists/README.md)
+- [Statisticians](../occupations/statisticians/README.md)
+- [Data Warehousing Specialists](../occupations/data-warehousing-specialists/README.md)
 
 ## Role
 
-- [Research Software Engineer](../roles/research-software-engineer.md)
-- [AI Evaluations Engineer](../roles/ai-evaluations-engineer.md)
-- [AI Engineer, Model Quality and Performance](../roles/model-quality-and-performance-engineer.md)
-- [Human-AI Interface Engineer](../roles/human-ai-interface-engineer.md)
-- [Frontend Engineer, AI Observability & Evals Platform](../roles/ai-observability-frontend-engineer.md)
-- [AI Evaluation Data Analyst](../roles/ai-evaluation-data-analyst.md)
-- [Responsible AI Specialist](../roles/responsible-ai-specialist.md)
-- [Data Pipeline Engineer](../roles/data-pipeline-engineer.md)
-- [Interpretability Research Engineer](../roles/interpretability-research-engineer.md)
+- [Research Software Engineer](../occupations/software-developers/roles/research-software-engineer.md)
+- [AI Evaluations Engineer](../occupations/software-developers/roles/ai-evaluations-engineer.md)
+- [AI Engineer, Model Quality and Performance](../occupations/software-developers/roles/model-quality-and-performance-engineer.md)
+- [Human-AI Interface Engineer](../occupations/software-developers/roles/human-ai-interface-engineer.md)
+- [Frontend Engineer, AI Observability & Evals Platform](../occupations/software-developers/roles/ai-observability-frontend-engineer.md)
+- [AI Evaluation Data Analyst](../occupations/data-scientists/roles/ai-evaluation-data-analyst.md)
+- [Responsible AI Specialist](../occupations/data-scientists/roles/responsible-ai-specialist.md)
+- [Data Pipeline Engineer](../occupations/data-warehousing-specialists/roles/data-pipeline-engineer.md)
+- [Interpretability Research Engineer](../occupations/computer-research-scientists/roles/interpretability-research-engineer.md)
 
 ## Course
 
@@ -71,16 +71,16 @@
 
 ## Organization
 
-- [University of São Paulo (USP)](../organizations/university-of-sao-paulo.md)
+- [University of São Paulo (USP)](../organizations/universities/university-of-sao-paulo.md)
 
-- [Glean](../organizations/glean.md)
-- [Anthropic](../organizations/anthropic.md)
-- [Allen Institute for AI (Ai2)](../organizations/allen-institute-for-ai.md)
-- [LangChain](../organizations/langchain.md)
-- [Princeton Research Computing](../organizations/princeton.md)
-- [Harvard University Research Computing and Data Services](../organizations/harvard.md)
-- [Kitware](../organizations/kitware.md)
-- [Northeastern University](../organizations/northeastern.md)
+- [Glean](../organizations/companies/glean.md)
+- [Anthropic](../organizations/companies/anthropic.md)
+- [Allen Institute for AI (Ai2)](../organizations/nonprofits/allen-institute-for-ai.md)
+- [LangChain](../organizations/companies/langchain.md)
+- [Princeton Research Computing](../organizations/universities/princeton.md)
+- [Harvard University Research Computing and Data Services](../organizations/universities/harvard.md)
+- [Kitware](../organizations/companies/kitware.md)
+- [Northeastern University](../organizations/universities/northeastern.md)
 
 ## Posting
 
@@ -99,7 +99,7 @@
 
 - [Mycroft reconciliation queue](../portfolio/mycroft-reconciliation.md)
 - [Madison claim review ledger](../portfolio/madison-claim-review.md)
-- [Humanitarians AI](../organizations/humanitarians-ai.md) · real organization, fictional internship.
+- [Humanitarians AI](../organizations/nonprofits/humanitarians-ai.md) · real organization, fictional internship.
 - [Mycroft control evidence checker](../portfolio/mycroft-control-evidence.md)
 - [Mycroft AP aging workbench](../portfolio/mycroft-aging-workbench.md)
 - [Madison campaign results audit](../portfolio/madison-campaign-results.md)

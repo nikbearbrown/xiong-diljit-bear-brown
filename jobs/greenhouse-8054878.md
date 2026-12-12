@@ -2,12 +2,12 @@
 
 > The candidate and portfolio are fictional. Linked postings and organizations are real public sources.
 
-**Organization:** [Allen Institute for AI (Ai2)](../organizations/allen-institute-for-ai.md)  
+**Organization:** [Allen Institute for AI (Ai2)](../organizations/nonprofits/allen-institute-for-ai.md)  
 **Location:** Seattle, WA  
 **Requisition ID:** 8054878  
 **Official posting:** [Employer listing](https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878)  
 **Observed listed:** 2026-12-10T03:26:46+00:00 via the [official board feed](https://boards-api.greenhouse.io/v1/boards/thealleninstitute/jobs). Recheck before acting.  
-**Related role:** [Interpretability Research Engineer](../roles/interpretability-research-engineer.md) (career mapping, not an employer-assigned classification).
+**Related role:** [Interpretability Research Engineer](../occupations/computer-research-scientists/roles/interpretability-research-engineer.md) (career mapping, not an employer-assigned classification).
 
 ## Employer evidence
 

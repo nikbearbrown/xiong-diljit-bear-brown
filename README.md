@@ -16,3 +16,8 @@ python3 scripts/check_live.py --output out
 \`\`\`
 
 The [retired synthetic board demonstration](https://github.com/nikbearbrown/xiong-diljit-bear-brown/tree/8f600317f085158409ef8093e8a48a61724729e2) is available in Git history for reference only. Synthetic input files remaining on main are isolated under tests for unit testing and are not used by the live run.
+
+## Browse tracker profiles
+
+- [Organizations](organizations/README.md), grouped by organization type.
+- [Occupations](occupations/README.md), with narrower roles nested inside.
