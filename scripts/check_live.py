@@ -9,6 +9,11 @@ import re
 import urllib.parse
 import urllib.request
 
+if __package__:
+    from .discover_daily import discover, discovery_digest
+else:
+    from discover_daily import discover, discovery_digest
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO = 'https://github.com/nikbearbrown/xiong-diljit-bear-brown/blob/main/'
 CV_PATH = 'cv/resume.json'
@@ -136,6 +141,7 @@ def evaluate(cv, rows, reader=fetch, intent=None, requirements_reviewed_on=None)
         'readable_boards': sum(board is not None for board in boards.values()),
         'status_counts': {state: counts[state] for state in STATUS_LABELS},
         'results': results,
+        'discovery': discover(rows, boards, intent or {}, now, boardsource, exact_url),
     }
 
 
@@ -201,6 +207,11 @@ def main():
     (args.output / 'live-report.json').write_text(
         json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     (args.output / 'live-digest.md').write_text(digest(result), encoding='utf-8')
+    discovery = result['discovery']
+    day = discovery['observed_at_utc'][:10]
+    (args.output / f'discovery-{day}.json').write_text(
+        json.dumps(discovery, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    (args.output / f'discovery-{day}.md').write_text(discovery_digest(discovery), encoding='utf-8')
     outcomes = ', '.join(f'{state}={count}' for state, count in result['status_counts'].items())
     print(f"{result['observed_at_utc']}: Checked {result['checked_postings']} postings on "
           f"{result['checked_boards']} boards ({result['readable_boards']} readable); {outcomes}")

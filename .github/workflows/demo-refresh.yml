@@ -31,7 +31,7 @@ jobs:
       - name: Generate a read-only match digest
         run: |
           python3 scripts/check_live.py --output out
-          cat out/live-digest.md >> "$GITHUB_STEP_SUMMARY"
+          cat out/live-digest.md out/discovery-*.md >> "$GITHUB_STEP_SUMMARY"
       - name: Save the official-board check
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
